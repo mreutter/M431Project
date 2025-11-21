@@ -1,25 +1,24 @@
 USE schulnetz; 
 
-INSERT INTO Department (Id, Designation) VALUES
-(1, 'Gesundheit'),
-(2, 'Soziales'),
-(3, 'Dienstleistung'),
-(4, 'Automobil'), 
-(5, 'Technik'),
-(6, 'Informatik'),
-(7, 'Planung'),
-(8, 'Infrastruktur'),
-(9, 'Innenausbau'),
-(10, 'Berufsmatura'),
-(11, 'Allgemeinbildung'),
-(12, 'Sport'); 
+INSERT INTO Department (Designation) VALUES
+('Gesundheit'),
+('Soziales'),
+('Dienstleistung'),
+('Automobil'), 
+('Technik'),
+('Informatik'),
+('Planung'),
+('Infrastruktur'),
+('Innenausbau'),
+('Berufsmatura'),
+('Allgemeinbildung'),
+('Sport'); 
 
 INSERT INTO VicePrincipal (Id, DepartmentId, Firstname, Lastname, Email) VALUES
 (1, 1, 'Regula', 'Tobler', 'regula.tobler@zg.ch'),
 (2, 2, 'Werner', 'Odermatt', 'werner.odermatt@zg.ch'), 
 (3, 3, 'Patrick', 'Zeiger', 'patrick.zeiger@zg.ch'),
-(4, 4, 'Alex', 'Kobel', 'alex.kobel@gibz.ch'), 
-(5, 5, 'Alex', 'Kobel', 'alex.kobel@gibz.ch');
+(4, 4, 'Alex', 'Kobel', 'alex.kobel@gibz.ch');
 
 INSERT INTO Class (Id, Designation) VALUES
 (1, '1.108'),
