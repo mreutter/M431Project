@@ -40,6 +40,7 @@ CREATE TABLE Specialisation (
 CREATE TABLE Teacher (
     Id INT PRIMARY KEY AUTO_INCREMENT NOT NULL,
     VicePrincipalId INT NOT NULL,
+    SecondaryVicePrincipal INT, -- Default if teacher doesnt have a second vice principal is null
     SpecialisationId INT NOT NULL,
     Firstname VARCHAR(50) NOT NULL,
     Lastname VARCHAR(50) NOT NULL,
@@ -79,7 +80,8 @@ CREATE TABLE SubjectAttendance (
     Id INT PRIMARY KEY AUTO_INCREMENT NOT NULL,
     SubjectExecutionId INT NOT NULL,
     StudentId INT NOT NULL,
-    Average DOUBLE,
+    ActualAverage DOUBLE,
+    AdjustedAverage DOUBLE,
 
     FOREIGN KEY (SubjectExecutionId) REFERENCES SubjectExecution(Id),
     FOREIGN KEY (StudentId) REFERENCES Student(Id)
@@ -90,6 +92,8 @@ CREATE TABLE Grade (
     ExamId INT NOT NULL,
     SubjectAttendanceId INT NOT NULL,
     Grade DOUBLE NOT NULL,
+    DateOfCompletion DATE NOT NULL,
+    MissedDateCount INT NOT NULL, -- Default for changed grade is 1
 
     FOREIGN KEY (ExamId) REFERENCES Exam(Id),
     FOREIGN KEY (SubjectAttendanceId) REFERENCES SubjectAttendance(Id)
