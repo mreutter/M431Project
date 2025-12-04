@@ -1,0 +1,130 @@
+﻿@* Pages/Teachers/TeacherEdit.razor
+   Formular zum Erstellen/Bearbeiten einer Lehrperson
+   mit Auswahl der Abteilungsleitung und Fachrichtung. *@
+@page "/teachers/new"
+@page "/teachers/{Id:int}"
+
+@using Schulnetz.Client.Dtos
+@using Schulnetz.Client.Services
+@inject TeacherService TeacherService
+@inject VicePrincipalService VicePrincipalService
+@inject SpecialisationService SpecialisationService
+@inject NavigationManager NavigationManager
+
+<h2>@(IsNew ? "Neue Lehrperson" : "Lehrperson bearbeiten")</h2>
+
+@if (vicePrincipals == null || specialisations == null)
+{
+    <p>Lade Abteilungsleitungen und Fachrichtungen...</p>
+}
+else
+{
+    <EditForm Model="teacher" OnValidSubmit="SaveAsync">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+
+        <div class="mb-3">
+            <label class="form-label">Vorname</label>
+            <InputText class="form-control" @bind-Value="teacher.Firstname" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Nachname</label>
+            <InputText class="form-control" @bind-Value="teacher.Lastname" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">E-Mail</label>
+            <InputText class="form-control" @bind-Value="teacher.Email" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Abteilungsleitung</label>
+            <InputSelect class="form-select" @bind-Value="teacher.VicePrincipalId">
+                <option value="">-- bitte wählen --</option>
+                @foreach (VicePrincipalDto vicePrincipal in vicePrincipals)
+                {
+                    <option value="@vicePrincipal.Id">
+                        @vicePrincipal.Firstname @vicePrincipal.Lastname
+                    </option>
+                }
+            </InputSelect>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Fachrichtung</label>
+            <InputSelect class="form-select" @bind-Value="teacher.SpecialisationId">
+                <option value="">-- bitte wählen --</option>
+                @foreach (SpecialisationDto specialisation in specialisations)
+                {
+                    <option value="@specialisation.Id">@specialisation.Designation</option>
+                }
+            </InputSelect>
+        </div>
+
+        <button type="submit" class="btn btn-primary me-2">Speichern</button>
+        <button type="button" class="btn btn-secondary" @onclick="Cancel">
+            Abbrechen
+        </button>
+    </EditForm>
+}
+
+@code {
+    [Parameter] public int? Id { get; set; }
+
+    /// <summary>
+    /// Die aktuell bearbeitete Lehrperson.
+    /// </summary>
+    private TeacherDto teacher = new TeacherDto();
+
+    /// <summary>
+    /// Liste aller Abteilungsleitungen für das Dropdown.
+    /// </summary>
+    private List<VicePrincipalDto>? vicePrincipals;
+
+    /// <summary>
+    /// Liste aller Fachrichtungen für das Dropdown.
+    /// </summary>
+    private List<SpecialisationDto>? specialisations;
+
+    private bool IsNew
+    {
+        get { return !Id.HasValue; }
+    }
+
+    protected override async Task OnInitializedAsync()
+    {
+        vicePrincipals = await VicePrincipalService.GetAllAsync();
+        specialisations = await SpecialisationService.GetAllAsync();
+
+        if (!IsNew)
+        {
+            TeacherDto? loaded =
+                await TeacherService.GetByIdAsync(Id!.Value);
+
+            if (loaded != null)
+            {
+                teacher = loaded;
+            }
+        }
+    }
+
+    private async Task SaveAsync()
+    {
+        if (IsNew)
+        {
+            await TeacherService.CreateAsync(teacher);
+        }
+        else
+        {
+            await TeacherService.UpdateAsync(Id!.Value, teacher);
+        }
+
+        NavigationManager.NavigateTo("/teachers");
+    }
+
+    private void Cancel()
+    {
+        NavigationManager.NavigateTo("/teachers");
+    }
+}

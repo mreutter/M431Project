@@ -1,0 +1,141 @@
+﻿@* Pages/Grades/GradeList.razor *@
+@page "/grades"
+
+@inject GradeService GradeService
+@inject ExamService ExamService
+@inject SubjectAttendanceService SubjectAttendanceService
+@inject StudentService StudentService
+@inject SubjectExecutionService SubjectExecutionService
+@inject SubjectService SubjectService
+@inject NavigationManager NavigationManager
+
+<h2>Noten</h2>
+
+<button class="btn btn-primary mb-2" @onclick="CreateGrade">
+    Neue Note
+</button>
+
+@if (grades == null)
+{
+    <p>Lade Daten...</p>
+}
+else if (grades.Count == 0)
+{
+    <p>Keine Noten vorhanden.</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Lernende/r</th>
+                <th>Prüfung</th>
+                <th>Note</th>
+                <th>Aktionen</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (GradeDto grade in grades)
+            {
+                <tr>
+                    <td>@grade.Id</td>
+                    <td>@GetStudentName(grade.SubjectAttendanceId)</td>
+                    <td>@GetExamText(grade.ExamId)</td>
+                    <td>@grade.GradeValue</td>
+                    <td>
+                        <button class="btn btn-sm btn-secondary me-1"
+                                @onclick="@(() => EditGrade(grade.Id))">
+                            Bearbeiten
+                        </button>
+                        <button class="btn btn-sm btn-danger"
+                                @onclick="@(() => DeleteGrade(grade.Id))">
+                            Löschen
+                        </button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<GradeDto>? grades;
+    private List<ExamDto> exams = new List<ExamDto>();
+    private List<SubjectAttendanceDto> attendances = new List<SubjectAttendanceDto>();
+    private List<StudentDto> students = new List<StudentDto>();
+    private List<SubjectExecutionDto> executions = new List<SubjectExecutionDto>();
+    private List<SubjectDto> subjects = new List<SubjectDto>();
+
+    protected override async Task OnInitializedAsync()
+    {
+        grades = await GradeService.GetAllAsync();
+        exams = await ExamService.GetAllAsync();
+        attendances = await SubjectAttendanceService.GetAllAsync();
+        students = await StudentService.GetAllAsync();
+        executions = await SubjectExecutionService.GetAllAsync();
+        subjects = await SubjectService.GetAllAsync();
+    }
+
+    private string GetStudentName(int attendanceId)
+    {
+        SubjectAttendanceDto? attendance =
+            attendances.Find(a => a.Id == attendanceId);
+
+        if (attendance == null)
+        {
+            return "-";
+        }
+
+        StudentDto? student =
+            students.Find(s => s.Id == attendance.StudentId);
+
+        if (student == null)
+        {
+            return "-";
+        }
+
+        return student.Firstname + " " + student.Lastname;
+    }
+
+    private string GetExamText(int examId)
+    {
+        ExamDto? exam =
+            exams.Find(e => e.Id == examId);
+
+        if (exam == null)
+        {
+            return "-";
+        }
+
+        SubjectExecutionDto? execution =
+            executions.Find(se => se.Id == exam.SubjectExecutionId);
+
+        SubjectDto? subject =
+            execution != null ? subjects.Find(s => s.Id == execution.SubjectId) : null;
+
+        string subjectName = subject != null ? subject.Designation : "Unbekannt";
+        string yearText = execution != null ? execution.Year.ToString() : "?";
+
+        return exam.Designation + " (" + subjectName + " " + yearText + ")";
+    }
+
+    private void CreateGrade()
+    {
+        NavigationManager.NavigateTo("/grades/new");
+    }
+
+    private void EditGrade(int id)
+    {
+        NavigationManager.NavigateTo($"/grades/{id}");
+    }
+
+    private async Task DeleteGrade(int id)
+    {
+        await GradeService.DeleteAsync(id);
+        if (grades != null)
+        {
+            grades.RemoveAll(g => g.Id == id);
+        }
+    }
+}
