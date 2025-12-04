@@ -17,21 +17,18 @@ public class GradeRepository : IGradeRepository
     }    
 
     /// <inheritdoc />
-
     public Grade? GetGradeById(int id)
     {
         return _db.Grades.Find(id);
     }    
 
     /// <inheritdoc />
-
     public IEnumerable<Grade> GetAllGrades()
     {
         return _db.Grades.ToList();
     }    
 
     /// <inheritdoc />
-
     public void AddGrade(Grade newGrade)
     {
         _db.Grades.Add(newGrade);
@@ -39,7 +36,6 @@ public class GradeRepository : IGradeRepository
     }    
 
     /// <inheritdoc />
-
     public void UpdateGrade(Grade updateGrade)
     {
         _db.Grades.Update(updateGrade);
@@ -47,7 +43,6 @@ public class GradeRepository : IGradeRepository
     }    
 
     /// <inheritdoc />
-
     public void DeleteGrade(Grade removeGrade)
     {
         _db.Grades.Remove(removeGrade);

@@ -17,15 +17,17 @@ public class SubjectService : ISubjectService
     {
         return new SubjectDto
         {
-            //Conversion to Dto
+        Designation = subject.Designation,
+
         };
     }
 
-    private Subject ToModel(SubjectDto subject)
+    private Subject ToModel(CreateSubjectDto subject)
     {
         return new Subject
         {
-            //Conversion to Model
+        Designation = subject.Designation,
+
         };
     }    
 

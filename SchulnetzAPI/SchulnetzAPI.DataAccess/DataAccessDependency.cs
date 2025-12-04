@@ -17,6 +17,7 @@ public static class DataAccessDependency
         services.AddDbContext<DBContext>(options =>
             options.UseMySql(connectionString,
                              ServerVersion.AutoDetect(connectionString)));
+
         services.AddScoped<IDepartmentRepository, DepartmentRepository>();
         services.AddScoped<IVicePrincipalRepository, VicePrincipalRepository>();
         services.AddScoped<ISchoolClassRepository, SchoolClassRepository>();
@@ -31,6 +32,5 @@ public static class DataAccessDependency
         services.AddScoped<IStatusRepository, StatusRepository>();
         services.AddScoped<IAverageAdjustRequestRepository, AverageAdjustRequestRepository>();
         services.AddScoped<IGradeAdjustRequestRepository, GradeAdjustRequestRepository>();
-
     }
 }

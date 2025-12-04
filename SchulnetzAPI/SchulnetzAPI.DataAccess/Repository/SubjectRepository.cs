@@ -17,21 +17,18 @@ public class SubjectRepository : ISubjectRepository
     }    
 
     /// <inheritdoc />
-
     public Subject? GetSubjectById(int id)
     {
         return _db.Subjects.Find(id);
     }    
 
     /// <inheritdoc />
-
     public IEnumerable<Subject> GetAllSubjects()
     {
         return _db.Subjects.ToList();
     }    
 
     /// <inheritdoc />
-
     public void AddSubject(Subject newSubject)
     {
         _db.Subjects.Add(newSubject);
@@ -39,7 +36,6 @@ public class SubjectRepository : ISubjectRepository
     }    
 
     /// <inheritdoc />
-
     public void UpdateSubject(Subject updateSubject)
     {
         _db.Subjects.Update(updateSubject);
@@ -47,7 +43,6 @@ public class SubjectRepository : ISubjectRepository
     }    
 
     /// <inheritdoc />
-
     public void DeleteSubject(Subject removeSubject)
     {
         _db.Subjects.Remove(removeSubject);

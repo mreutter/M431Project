@@ -1,0 +1,13 @@
+C:\Users\reuttem1\Desktop\GIBZ\M431\SchulnetzAPI\SchulnetzAPI.DataAccess\bin\Debug\net8.0\SchulnetzAPI.DataAccess.deps.json
+C:\Users\reuttem1\Desktop\GIBZ\M431\SchulnetzAPI\SchulnetzAPI.DataAccess\bin\Debug\net8.0\SchulnetzAPI.DataAccess.dll
+C:\Users\reuttem1\Desktop\GIBZ\M431\SchulnetzAPI\SchulnetzAPI.DataAccess\bin\Debug\net8.0\SchulnetzAPI.DataAccess.pdb
+C:\Users\reuttem1\Desktop\GIBZ\M431\SchulnetzAPI\SchulnetzAPI.DataAccess\obj\Debug\net8.0\SchulnetzAPI.DataAccess.csproj.AssemblyReference.cache
+C:\Users\reuttem1\Desktop\GIBZ\M431\SchulnetzAPI\SchulnetzAPI.DataAccess\obj\Debug\net8.0\SchulnetzAPI.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\reuttem1\Desktop\GIBZ\M431\SchulnetzAPI\SchulnetzAPI.DataAccess\obj\Debug\net8.0\SchulnetzAPI.DataAccess.AssemblyInfoInputs.cache
+C:\Users\reuttem1\Desktop\GIBZ\M431\SchulnetzAPI\SchulnetzAPI.DataAccess\obj\Debug\net8.0\SchulnetzAPI.DataAccess.AssemblyInfo.cs
+C:\Users\reuttem1\Desktop\GIBZ\M431\SchulnetzAPI\SchulnetzAPI.DataAccess\obj\Debug\net8.0\SchulnetzAPI.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\reuttem1\Desktop\GIBZ\M431\SchulnetzAPI\SchulnetzAPI.DataAccess\obj\Debug\net8.0\SchulnetzAPI.DataAccess.sourcelink.json
+C:\Users\reuttem1\Desktop\GIBZ\M431\SchulnetzAPI\SchulnetzAPI.DataAccess\obj\Debug\net8.0\SchulnetzAPI.DataAccess.dll
+C:\Users\reuttem1\Desktop\GIBZ\M431\SchulnetzAPI\SchulnetzAPI.DataAccess\obj\Debug\net8.0\refint\SchulnetzAPI.DataAccess.dll
+C:\Users\reuttem1\Desktop\GIBZ\M431\SchulnetzAPI\SchulnetzAPI.DataAccess\obj\Debug\net8.0\SchulnetzAPI.DataAccess.pdb
+C:\Users\reuttem1\Desktop\GIBZ\M431\SchulnetzAPI\SchulnetzAPI.DataAccess\obj\Debug\net8.0\ref\SchulnetzAPI.DataAccess.dll

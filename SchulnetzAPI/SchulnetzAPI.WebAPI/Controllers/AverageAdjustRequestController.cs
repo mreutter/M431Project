@@ -7,7 +7,7 @@ namespace SchulnetzAPI.WebAPI.Controllers; //Custom Path
 
 [Route("api/[controller]")] //Custom Route
 [ApiController]
-[Authorize]
+/*[Authorize]*/
 public class AverageAdjustRequest : ControllerBase
 {
     private readonly IAverageAdjustRequestService _averageAdjustRequestService;

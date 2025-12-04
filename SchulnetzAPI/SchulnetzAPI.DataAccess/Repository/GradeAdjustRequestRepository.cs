@@ -17,21 +17,18 @@ public class GradeAdjustRequestRepository : IGradeAdjustRequestRepository
     }    
 
     /// <inheritdoc />
-
     public GradeAdjustRequest? GetGradeAdjustRequestById(int id)
     {
         return _db.GradeAdjustRequests.Find(id);
     }    
 
     /// <inheritdoc />
-
     public IEnumerable<GradeAdjustRequest> GetAllGradeAdjustRequests()
     {
         return _db.GradeAdjustRequests.ToList();
     }    
 
     /// <inheritdoc />
-
     public void AddGradeAdjustRequest(GradeAdjustRequest newGradeAdjustRequest)
     {
         _db.GradeAdjustRequests.Add(newGradeAdjustRequest);
@@ -39,7 +36,6 @@ public class GradeAdjustRequestRepository : IGradeAdjustRequestRepository
     }    
 
     /// <inheritdoc />
-
     public void UpdateGradeAdjustRequest(GradeAdjustRequest updateGradeAdjustRequest)
     {
         _db.GradeAdjustRequests.Update(updateGradeAdjustRequest);
@@ -47,7 +43,6 @@ public class GradeAdjustRequestRepository : IGradeAdjustRequestRepository
     }    
 
     /// <inheritdoc />
-
     public void DeleteGradeAdjustRequest(GradeAdjustRequest removeGradeAdjustRequest)
     {
         _db.GradeAdjustRequests.Remove(removeGradeAdjustRequest);

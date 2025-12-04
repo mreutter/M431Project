@@ -17,15 +17,23 @@ public class VicePrincipalService : IVicePrincipalService
     {
         return new VicePrincipalDto
         {
-            //Conversion to Dto
+        DepartmentId = vicePrincipal.DepartmentId,
+        Firstname = vicePrincipal.Firstname,
+        Lastname = vicePrincipal.Lastname,
+        Email = vicePrincipal.Email,
+
         };
     }
 
-    private VicePrincipal ToModel(VicePrincipalDto vicePrincipal)
+    private VicePrincipal ToModel(CreateVicePrincipalDto vicePrincipal)
     {
         return new VicePrincipal
         {
-            //Conversion to Model
+        DepartmentId = vicePrincipal.DepartmentId,
+        Firstname = vicePrincipal.Firstname,
+        Lastname = vicePrincipal.Lastname,
+        Email = vicePrincipal.Email,
+
         };
     }    
 

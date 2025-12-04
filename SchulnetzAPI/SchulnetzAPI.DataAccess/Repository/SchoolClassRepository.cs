@@ -17,40 +17,35 @@ public class SchoolClassRepository : ISchoolClassRepository
     }    
 
     /// <inheritdoc />
-
     public SchoolClass? GetSchoolClassById(int id)
     {
-        return _db.SchoolClasss.Find(id);
+        return _db.SchoolClasses.Find(id);
     }    
 
     /// <inheritdoc />
-
     public IEnumerable<SchoolClass> GetAllSchoolClasss()
     {
-        return _db.SchoolClasss.ToList();
+        return _db.SchoolClasses.ToList();
     }    
 
     /// <inheritdoc />
-
     public void AddSchoolClass(SchoolClass newSchoolClass)
     {
-        _db.SchoolClasss.Add(newSchoolClass);
+        _db.SchoolClasses.Add(newSchoolClass);
         _db.SaveChanges();
     }    
 
     /// <inheritdoc />
-
     public void UpdateSchoolClass(SchoolClass updateSchoolClass)
     {
-        _db.SchoolClasss.Update(updateSchoolClass);
+        _db.SchoolClasses.Update(updateSchoolClass);
         _db.SaveChanges();
     }    
 
     /// <inheritdoc />
-
     public void DeleteSchoolClass(SchoolClass removeSchoolClass)
     {
-        _db.SchoolClasss.Remove(removeSchoolClass);
+        _db.SchoolClasses.Remove(removeSchoolClass);
         _db.SaveChanges();
     }
 }

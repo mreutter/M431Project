@@ -3,37 +3,37 @@ using SchulnetzAPI.Services.DTO;
 namespace SchulnetzAPI.Services.Service;
 
 public interface ITeacherService
-{        /// <summary>
+{    /// <summary>
     /// Gets the Teacher with the given id.
     /// </summary>
-    /// <param name=\"id\"> The id of the looked up Teacher.</param>
+    /// <param name="id"> The id of the looked up Teacher.</param>
     /// <returns>The TeacherDto of the Model with the specified id.</returns>
 
     TeacherDto? GetTeacherById(int id);
-        /// <summary>
+    /// <summary>
     /// Gets all Teachers.
     /// </summary>
     /// <returns> A list of all TeacherDtos.</returns>
 
     IEnumerable<TeacherDto> GetAllTeachers();
-        /// <summary>
+    /// <summary>
     /// Adds a Teacher to the database via the CreateTeacherDto.
     /// </summary>
-    /// <param name=\"CreateTeacherDto\">A Dto to be added to the database. </param>
+    /// <param name="CreateTeacherDto">A Dto to be added to the database. </param>
     /// <returns> The id of the newly created Teacher. </returns>
 
-    int AddTeacher(CreateTeacherDto {modelName.ToLower()});
-        /// <summary>
+    int AddTeacher(CreateTeacherDto teacher);
+    /// <summary>
     /// Updates a Teacher of the database via the UpdateTeacherDto.
     /// </summary>
-    /// <param name=\"CreateTeacherDto\">The Dto to be changed in the database. </param>
+    /// <param name="CreateTeacherDto">The Dto to be changed in the database. </param>
     /// <returns> Whether or not the update was successful. </returns>
 
-    bool UpdateTeacher(int id, UpdateTeacherDto {modelName.ToLower()});
-        /// <summary>
+    bool UpdateTeacher(int id, UpdateTeacherDto teacher);
+    /// <summary>
     /// Deletes a Teacher with the specified id.
     /// </summary>
-    /// <param name=\"id\"> The id of the Teacher to be deleted. </param>
+    /// <param name="id"> The id of the Teacher to be deleted. </param>
     /// <returns> Wether or not the deletion was successful. </returns>
 
     bool DeleteTeacher(int id);

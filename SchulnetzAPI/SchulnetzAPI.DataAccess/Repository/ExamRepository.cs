@@ -17,21 +17,18 @@ public class ExamRepository : IExamRepository
     }    
 
     /// <inheritdoc />
-
     public Exam? GetExamById(int id)
     {
         return _db.Exams.Find(id);
     }    
 
     /// <inheritdoc />
-
     public IEnumerable<Exam> GetAllExams()
     {
         return _db.Exams.ToList();
     }    
 
     /// <inheritdoc />
-
     public void AddExam(Exam newExam)
     {
         _db.Exams.Add(newExam);
@@ -39,7 +36,6 @@ public class ExamRepository : IExamRepository
     }    
 
     /// <inheritdoc />
-
     public void UpdateExam(Exam updateExam)
     {
         _db.Exams.Update(updateExam);
@@ -47,7 +43,6 @@ public class ExamRepository : IExamRepository
     }    
 
     /// <inheritdoc />
-
     public void DeleteExam(Exam removeExam)
     {
         _db.Exams.Remove(removeExam);

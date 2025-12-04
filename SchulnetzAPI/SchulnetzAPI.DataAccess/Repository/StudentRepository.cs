@@ -17,21 +17,18 @@ public class StudentRepository : IStudentRepository
     }    
 
     /// <inheritdoc />
-
     public Student? GetStudentById(int id)
     {
         return _db.Students.Find(id);
     }    
 
     /// <inheritdoc />
-
     public IEnumerable<Student> GetAllStudents()
     {
         return _db.Students.ToList();
     }    
 
     /// <inheritdoc />
-
     public void AddStudent(Student newStudent)
     {
         _db.Students.Add(newStudent);
@@ -39,7 +36,6 @@ public class StudentRepository : IStudentRepository
     }    
 
     /// <inheritdoc />
-
     public void UpdateStudent(Student updateStudent)
     {
         _db.Students.Update(updateStudent);
@@ -47,7 +43,6 @@ public class StudentRepository : IStudentRepository
     }    
 
     /// <inheritdoc />
-
     public void DeleteStudent(Student removeStudent)
     {
         _db.Students.Remove(removeStudent);

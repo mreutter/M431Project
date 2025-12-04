@@ -1,4 +1,4 @@
-using SchulnetzAPI.WebAPI.DTO;
+/*using SchulnetzAPI.WebAPI.DTO;
 using SchulnetzAPI.WebAPI.Service; //Folder names
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
@@ -27,3 +27,4 @@ public class AuthController : ControllerBase //Custom Controller Auth
         return loginRes == null ? Unauthorized() : Ok(loginRes);
     }
 }
+*/

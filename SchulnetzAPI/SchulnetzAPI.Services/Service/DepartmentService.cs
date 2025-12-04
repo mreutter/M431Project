@@ -17,15 +17,17 @@ public class DepartmentService : IDepartmentService
     {
         return new DepartmentDto
         {
-            //Conversion to Dto
+        Designation = department.Designation,
+
         };
     }
 
-    private Department ToModel(DepartmentDto department)
+    private Department ToModel(CreateDepartmentDto department)
     {
         return new Department
         {
-            //Conversion to Model
+        Designation = department.Designation,
+
         };
     }    
 

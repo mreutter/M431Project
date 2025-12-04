@@ -17,21 +17,18 @@ public class SubjectExecutionRepository : ISubjectExecutionRepository
     }    
 
     /// <inheritdoc />
-
     public SubjectExecution? GetSubjectExecutionById(int id)
     {
         return _db.SubjectExecutions.Find(id);
     }    
 
     /// <inheritdoc />
-
     public IEnumerable<SubjectExecution> GetAllSubjectExecutions()
     {
         return _db.SubjectExecutions.ToList();
     }    
 
     /// <inheritdoc />
-
     public void AddSubjectExecution(SubjectExecution newSubjectExecution)
     {
         _db.SubjectExecutions.Add(newSubjectExecution);
@@ -39,7 +36,6 @@ public class SubjectExecutionRepository : ISubjectExecutionRepository
     }    
 
     /// <inheritdoc />
-
     public void UpdateSubjectExecution(SubjectExecution updateSubjectExecution)
     {
         _db.SubjectExecutions.Update(updateSubjectExecution);
@@ -47,7 +43,6 @@ public class SubjectExecutionRepository : ISubjectExecutionRepository
     }    
 
     /// <inheritdoc />
-
     public void DeleteSubjectExecution(SubjectExecution removeSubjectExecution)
     {
         _db.SubjectExecutions.Remove(removeSubjectExecution);

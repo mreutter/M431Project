@@ -17,15 +17,17 @@ public class SpecialisationService : ISpecialisationService
     {
         return new SpecialisationDto
         {
-            //Conversion to Dto
+        Designation = specialisation.Designation,
+
         };
     }
 
-    private Specialisation ToModel(SpecialisationDto specialisation)
+    private Specialisation ToModel(CreateSpecialisationDto specialisation)
     {
         return new Specialisation
         {
-            //Conversion to Model
+        Designation = specialisation.Designation,
+
         };
     }    
 

@@ -17,15 +17,23 @@ public class ExamService : IExamService
     {
         return new ExamDto
         {
-            //Conversion to Dto
+        SubjectExecutionId = exam.SubjectExecutionId,
+        Designation = exam.Designation,
+        Description = exam.Description,
+        Weight = exam.Weight,
+
         };
     }
 
-    private Exam ToModel(ExamDto exam)
+    private Exam ToModel(CreateExamDto exam)
     {
         return new Exam
         {
-            //Conversion to Model
+        SubjectExecutionId = exam.SubjectExecutionId,
+        Designation = exam.Designation,
+        Description = exam.Description,
+        Weight = exam.Weight,
+
         };
     }    
 

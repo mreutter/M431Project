@@ -17,21 +17,18 @@ public class TeacherRepository : ITeacherRepository
     }    
 
     /// <inheritdoc />
-
     public Teacher? GetTeacherById(int id)
     {
         return _db.Teachers.Find(id);
     }    
 
     /// <inheritdoc />
-
     public IEnumerable<Teacher> GetAllTeachers()
     {
         return _db.Teachers.ToList();
     }    
 
     /// <inheritdoc />
-
     public void AddTeacher(Teacher newTeacher)
     {
         _db.Teachers.Add(newTeacher);
@@ -39,7 +36,6 @@ public class TeacherRepository : ITeacherRepository
     }    
 
     /// <inheritdoc />
-
     public void UpdateTeacher(Teacher updateTeacher)
     {
         _db.Teachers.Update(updateTeacher);
@@ -47,7 +43,6 @@ public class TeacherRepository : ITeacherRepository
     }    
 
     /// <inheritdoc />
-
     public void DeleteTeacher(Teacher removeTeacher)
     {
         _db.Teachers.Remove(removeTeacher);

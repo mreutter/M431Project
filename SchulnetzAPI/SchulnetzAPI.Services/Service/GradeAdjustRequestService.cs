@@ -17,15 +17,21 @@ public class GradeAdjustRequestService : IGradeAdjustRequestService
     {
         return new GradeAdjustRequestDto
         {
-            //Conversion to Dto
+        StatusId = gradeAdjustRequest.StatusId,
+        SubjectAttendanceId = gradeAdjustRequest.SubjectAttendanceId,
+        GradeId = gradeAdjustRequest.GradeId,
+
         };
     }
 
-    private GradeAdjustRequest ToModel(GradeAdjustRequestDto gradeAdjustRequest)
+    private GradeAdjustRequest ToModel(CreateGradeAdjustRequestDto gradeAdjustRequest)
     {
         return new GradeAdjustRequest
         {
-            //Conversion to Model
+        StatusId = gradeAdjustRequest.StatusId,
+        SubjectAttendanceId = gradeAdjustRequest.SubjectAttendanceId,
+        GradeId = gradeAdjustRequest.GradeId,
+
         };
     }    
 

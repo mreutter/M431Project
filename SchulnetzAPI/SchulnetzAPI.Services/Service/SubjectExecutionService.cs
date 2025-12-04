@@ -17,15 +17,21 @@ public class SubjectExecutionService : ISubjectExecutionService
     {
         return new SubjectExecutionDto
         {
-            //Conversion to Dto
+        TeacherId = subjectExecution.TeacherId,
+        SubjectId = subjectExecution.SubjectId,
+        Year = subjectExecution.Year,
+
         };
     }
 
-    private SubjectExecution ToModel(SubjectExecutionDto subjectExecution)
+    private SubjectExecution ToModel(CreateSubjectExecutionDto subjectExecution)
     {
         return new SubjectExecution
         {
-            //Conversion to Model
+        TeacherId = subjectExecution.TeacherId,
+        SubjectId = subjectExecution.SubjectId,
+        Year = subjectExecution.Year,
+
         };
     }    
 

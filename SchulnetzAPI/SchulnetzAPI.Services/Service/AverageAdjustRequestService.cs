@@ -17,15 +17,21 @@ public class AverageAdjustRequestService : IAverageAdjustRequestService
     {
         return new AverageAdjustRequestDto
         {
-            //Conversion to Dto
+        StatusId = averageAdjustRequest.StatusId,
+        SubjectAttendanceId = averageAdjustRequest.SubjectAttendanceId,
+        AdjustedAverage = averageAdjustRequest.AdjustedAverage,
+
         };
     }
 
-    private AverageAdjustRequest ToModel(AverageAdjustRequestDto averageAdjustRequest)
+    private AverageAdjustRequest ToModel(CreateAverageAdjustRequestDto averageAdjustRequest)
     {
         return new AverageAdjustRequest
         {
-            //Conversion to Model
+        StatusId = averageAdjustRequest.StatusId,
+        SubjectAttendanceId = averageAdjustRequest.SubjectAttendanceId,
+        AdjustedAverage = averageAdjustRequest.AdjustedAverage,
+
         };
     }    
 

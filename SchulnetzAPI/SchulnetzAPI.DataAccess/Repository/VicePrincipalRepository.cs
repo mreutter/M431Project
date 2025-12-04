@@ -17,21 +17,18 @@ public class VicePrincipalRepository : IVicePrincipalRepository
     }    
 
     /// <inheritdoc />
-
     public VicePrincipal? GetVicePrincipalById(int id)
     {
         return _db.VicePrincipals.Find(id);
     }    
 
     /// <inheritdoc />
-
     public IEnumerable<VicePrincipal> GetAllVicePrincipals()
     {
         return _db.VicePrincipals.ToList();
     }    
 
     /// <inheritdoc />
-
     public void AddVicePrincipal(VicePrincipal newVicePrincipal)
     {
         _db.VicePrincipals.Add(newVicePrincipal);
@@ -39,7 +36,6 @@ public class VicePrincipalRepository : IVicePrincipalRepository
     }    
 
     /// <inheritdoc />
-
     public void UpdateVicePrincipal(VicePrincipal updateVicePrincipal)
     {
         _db.VicePrincipals.Update(updateVicePrincipal);
@@ -47,7 +43,6 @@ public class VicePrincipalRepository : IVicePrincipalRepository
     }    
 
     /// <inheritdoc />
-
     public void DeleteVicePrincipal(VicePrincipal removeVicePrincipal)
     {
         _db.VicePrincipals.Remove(removeVicePrincipal);

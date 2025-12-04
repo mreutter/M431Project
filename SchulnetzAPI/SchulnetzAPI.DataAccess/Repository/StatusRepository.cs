@@ -17,40 +17,35 @@ public class StatusRepository : IStatusRepository
     }    
 
     /// <inheritdoc />
-
     public Status? GetStatusById(int id)
     {
-        return _db.Statuss.Find(id);
+        return _db.Statuses.Find(id);
     }    
 
     /// <inheritdoc />
-
     public IEnumerable<Status> GetAllStatuss()
     {
-        return _db.Statuss.ToList();
+        return _db.Statuses.ToList();
     }    
 
     /// <inheritdoc />
-
     public void AddStatus(Status newStatus)
     {
-        _db.Statuss.Add(newStatus);
+        _db.Statuses.Add(newStatus);
         _db.SaveChanges();
     }    
 
     /// <inheritdoc />
-
     public void UpdateStatus(Status updateStatus)
     {
-        _db.Statuss.Update(updateStatus);
+        _db.Statuses.Update(updateStatus);
         _db.SaveChanges();
     }    
 
     /// <inheritdoc />
-
     public void DeleteStatus(Status removeStatus)
     {
-        _db.Statuss.Remove(removeStatus);
+        _db.Statuses.Remove(removeStatus);
         _db.SaveChanges();
     }
 }

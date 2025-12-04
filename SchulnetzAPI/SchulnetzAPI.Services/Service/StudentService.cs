@@ -17,15 +17,21 @@ public class StudentService : IStudentService
     {
         return new StudentDto
         {
-            //Conversion to Dto
+        ClassId = student.ClassId,
+        Firstname = student.Firstname,
+        Lastname = student.Lastname,
+
         };
     }
 
-    private Student ToModel(StudentDto student)
+    private Student ToModel(CreateStudentDto student)
     {
         return new Student
         {
-            //Conversion to Model
+        ClassId = student.ClassId,
+        Firstname = student.Firstname,
+        Lastname = student.Lastname,
+
         };
     }    
 

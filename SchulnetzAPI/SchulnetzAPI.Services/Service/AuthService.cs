@@ -1,4 +1,4 @@
-using SchulnetzAPI.DataAccess.Model;
+/*using SchulnetzAPI.DataAccess.Model;
 using SchulnetzAPI.DataAccess.Repository;
 using SchulnetzAPI.Services.DTO;
 using Microsoft.Extensions.Configuration;
@@ -60,3 +60,4 @@ public class AuthService : IAuthService
         return tokenHandler.WriteToken(token);
     }
 }
+*/

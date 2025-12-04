@@ -17,15 +17,17 @@ public class StatusService : IStatusService
     {
         return new StatusDto
         {
-            //Conversion to Dto
+        Designation = status.Designation,
+
         };
     }
 
-    private Status ToModel(StatusDto status)
+    private Status ToModel(CreateStatusDto status)
     {
         return new Status
         {
-            //Conversion to Model
+        Designation = status.Designation,
+
         };
     }    
 

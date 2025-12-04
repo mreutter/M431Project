@@ -7,7 +7,7 @@ namespace SchulnetzAPI.WebAPI.Controllers; //Custom Path
 
 [Route("api/[controller]")] //Custom Route
 [ApiController]
-[Authorize]
+/*[Authorize]*/
 public class Exam : ControllerBase
 {
     private readonly IExamService _examService;

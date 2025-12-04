@@ -17,15 +17,23 @@ public class SubjectAttendanceService : ISubjectAttendanceService
     {
         return new SubjectAttendanceDto
         {
-            //Conversion to Dto
+        SubjectExecutionId = subjectAttendance.SubjectExecutionId,
+        StudentId = subjectAttendance.StudentId,
+        ActualAverage = subjectAttendance.ActualAverage,
+        AdjustedAverage = subjectAttendance.AdjustedAverage,
+
         };
     }
 
-    private SubjectAttendance ToModel(SubjectAttendanceDto subjectAttendance)
+    private SubjectAttendance ToModel(CreateSubjectAttendanceDto subjectAttendance)
     {
         return new SubjectAttendance
         {
-            //Conversion to Model
+        SubjectExecutionId = subjectAttendance.SubjectExecutionId,
+        StudentId = subjectAttendance.StudentId,
+        ActualAverage = subjectAttendance.ActualAverage,
+        AdjustedAverage = subjectAttendance.AdjustedAverage,
+
         };
     }    
 

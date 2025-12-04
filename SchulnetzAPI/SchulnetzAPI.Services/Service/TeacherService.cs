@@ -17,15 +17,27 @@ public class TeacherService : ITeacherService
     {
         return new TeacherDto
         {
-            //Conversion to Dto
+        VicePrincipalId = teacher.VicePrincipalId,
+        SecondaryVicePrincipal = teacher.SecondaryVicePrincipal,
+        SpecialisationId = teacher.SpecialisationId,
+        Firstname = teacher.Firstname,
+        Lastname = teacher.Lastname,
+        Email = teacher.Email,
+
         };
     }
 
-    private Teacher ToModel(TeacherDto teacher)
+    private Teacher ToModel(CreateTeacherDto teacher)
     {
         return new Teacher
         {
-            //Conversion to Model
+        VicePrincipalId = teacher.VicePrincipalId,
+        SecondaryVicePrincipal = teacher.SecondaryVicePrincipal,
+        SpecialisationId = teacher.SpecialisationId,
+        Firstname = teacher.Firstname,
+        Lastname = teacher.Lastname,
+        Email = teacher.Email,
+
         };
     }    
 

@@ -17,21 +17,18 @@ public class SpecialisationRepository : ISpecialisationRepository
     }    
 
     /// <inheritdoc />
-
     public Specialisation? GetSpecialisationById(int id)
     {
         return _db.Specialisations.Find(id);
     }    
 
     /// <inheritdoc />
-
     public IEnumerable<Specialisation> GetAllSpecialisations()
     {
         return _db.Specialisations.ToList();
     }    
 
     /// <inheritdoc />
-
     public void AddSpecialisation(Specialisation newSpecialisation)
     {
         _db.Specialisations.Add(newSpecialisation);
@@ -39,7 +36,6 @@ public class SpecialisationRepository : ISpecialisationRepository
     }    
 
     /// <inheritdoc />
-
     public void UpdateSpecialisation(Specialisation updateSpecialisation)
     {
         _db.Specialisations.Update(updateSpecialisation);
@@ -47,7 +43,6 @@ public class SpecialisationRepository : ISpecialisationRepository
     }    
 
     /// <inheritdoc />
-
     public void DeleteSpecialisation(Specialisation removeSpecialisation)
     {
         _db.Specialisations.Remove(removeSpecialisation);

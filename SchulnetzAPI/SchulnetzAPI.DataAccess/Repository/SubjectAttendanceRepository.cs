@@ -17,21 +17,18 @@ public class SubjectAttendanceRepository : ISubjectAttendanceRepository
     }    
 
     /// <inheritdoc />
-
     public SubjectAttendance? GetSubjectAttendanceById(int id)
     {
         return _db.SubjectAttendances.Find(id);
     }    
 
     /// <inheritdoc />
-
     public IEnumerable<SubjectAttendance> GetAllSubjectAttendances()
     {
         return _db.SubjectAttendances.ToList();
     }    
 
     /// <inheritdoc />
-
     public void AddSubjectAttendance(SubjectAttendance newSubjectAttendance)
     {
         _db.SubjectAttendances.Add(newSubjectAttendance);
@@ -39,7 +36,6 @@ public class SubjectAttendanceRepository : ISubjectAttendanceRepository
     }    
 
     /// <inheritdoc />
-
     public void UpdateSubjectAttendance(SubjectAttendance updateSubjectAttendance)
     {
         _db.SubjectAttendances.Update(updateSubjectAttendance);
@@ -47,7 +43,6 @@ public class SubjectAttendanceRepository : ISubjectAttendanceRepository
     }    
 
     /// <inheritdoc />
-
     public void DeleteSubjectAttendance(SubjectAttendance removeSubjectAttendance)
     {
         _db.SubjectAttendances.Remove(removeSubjectAttendance);

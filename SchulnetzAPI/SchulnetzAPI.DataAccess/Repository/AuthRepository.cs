@@ -1,4 +1,4 @@
-using SchulnetzAPI.DataAccess.Model;
+/*using SchulnetzAPI.DataAccess.Model;
 
 namespace SchulnetzAPI.DataAccess.Repository;
 
@@ -21,3 +21,4 @@ public class AuthRepository : IAuthRepository
         return _db.implementTeacher / VicePrincipal either or.FirstOrDefault(u => u.Email == email); //use Find instead?
     }
 }
+*/

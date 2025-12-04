@@ -17,15 +17,17 @@ public class SchoolClassService : ISchoolClassService
     {
         return new SchoolClassDto
         {
-            //Conversion to Dto
+        Designation = schoolClass.Designation,
+
         };
     }
 
-    private SchoolClass ToModel(SchoolClassDto schoolClass)
+    private SchoolClass ToModel(CreateSchoolClassDto schoolClass)
     {
         return new SchoolClass
         {
-            //Conversion to Model
+        Designation = schoolClass.Designation,
+
         };
     }    
 

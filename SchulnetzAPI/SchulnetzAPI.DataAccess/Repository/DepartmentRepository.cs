@@ -17,21 +17,18 @@ public class DepartmentRepository : IDepartmentRepository
     }    
 
     /// <inheritdoc />
-
     public Department? GetDepartmentById(int id)
     {
         return _db.Departments.Find(id);
     }    
 
     /// <inheritdoc />
-
     public IEnumerable<Department> GetAllDepartments()
     {
         return _db.Departments.ToList();
     }    
 
     /// <inheritdoc />
-
     public void AddDepartment(Department newDepartment)
     {
         _db.Departments.Add(newDepartment);
@@ -39,7 +36,6 @@ public class DepartmentRepository : IDepartmentRepository
     }    
 
     /// <inheritdoc />
-
     public void UpdateDepartment(Department updateDepartment)
     {
         _db.Departments.Update(updateDepartment);
@@ -47,7 +43,6 @@ public class DepartmentRepository : IDepartmentRepository
     }    
 
     /// <inheritdoc />
-
     public void DeleteDepartment(Department removeDepartment)
     {
         _db.Departments.Remove(removeDepartment);

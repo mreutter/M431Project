@@ -17,21 +17,18 @@ public class AverageAdjustRequestRepository : IAverageAdjustRequestRepository
     }    
 
     /// <inheritdoc />
-
     public AverageAdjustRequest? GetAverageAdjustRequestById(int id)
     {
         return _db.AverageAdjustRequests.Find(id);
     }    
 
     /// <inheritdoc />
-
     public IEnumerable<AverageAdjustRequest> GetAllAverageAdjustRequests()
     {
         return _db.AverageAdjustRequests.ToList();
     }    
 
     /// <inheritdoc />
-
     public void AddAverageAdjustRequest(AverageAdjustRequest newAverageAdjustRequest)
     {
         _db.AverageAdjustRequests.Add(newAverageAdjustRequest);
@@ -39,7 +36,6 @@ public class AverageAdjustRequestRepository : IAverageAdjustRequestRepository
     }    
 
     /// <inheritdoc />
-
     public void UpdateAverageAdjustRequest(AverageAdjustRequest updateAverageAdjustRequest)
     {
         _db.AverageAdjustRequests.Update(updateAverageAdjustRequest);
@@ -47,7 +43,6 @@ public class AverageAdjustRequestRepository : IAverageAdjustRequestRepository
     }    
 
     /// <inheritdoc />
-
     public void DeleteAverageAdjustRequest(AverageAdjustRequest removeAverageAdjustRequest)
     {
         _db.AverageAdjustRequests.Remove(removeAverageAdjustRequest);

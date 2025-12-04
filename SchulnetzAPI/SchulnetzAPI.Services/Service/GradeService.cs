@@ -17,15 +17,25 @@ public class GradeService : IGradeService
     {
         return new GradeDto
         {
-            //Conversion to Dto
+        ExamId = grade.ExamId,
+        SubjectAttendanceId = grade.SubjectAttendanceId,
+        GradeValue = grade.GradeValue,
+        DateOfCompletion = grade.DateOfCompletion,
+        MissedDateCount = grade.MissedDateCount,
+
         };
     }
 
-    private Grade ToModel(GradeDto grade)
+    private Grade ToModel(CreateGradeDto grade)
     {
         return new Grade
         {
-            //Conversion to Model
+        ExamId = grade.ExamId,
+        SubjectAttendanceId = grade.SubjectAttendanceId,
+        GradeValue = grade.GradeValue,
+        DateOfCompletion = grade.DateOfCompletion,
+        MissedDateCount = grade.MissedDateCount,
+
         };
     }    
 
