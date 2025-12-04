@@ -1,0 +1,83 @@
+using SchulnetzAPI.DataAccess.Model;
+using SchulnetzAPI.DataAccess.Repository;
+using SchulnetzAPI.Services.DTO;
+
+namespace SchulnetzAPI.Services.Service;
+
+public class VicePrincipalService : IVicePrincipalService
+{
+    private readonly IVicePrincipalRepository _vicePrincipalRepository;
+
+    public VicePrincipalService(IVicePrincipalRepository vicePrincipalRepository)
+    {
+        _vicePrincipalRepository = vicePrincipalRepository;
+    }
+
+    private VicePrincipalDto ToDto(VicePrincipal vicePrincipal)
+    {
+        return new VicePrincipalDto
+        {
+            //Conversion to Dto
+        };
+    }
+
+    private VicePrincipal ToModel(VicePrincipalDto vicePrincipal)
+    {
+        return new VicePrincipal
+        {
+            //Conversion to Model
+        };
+    }    
+
+    /// <inheritdoc />
+
+    public VicePrincipalDto? GetVicePrincipalById(int id)
+    {
+        VicePrincipal? vicePrincipal = _vicePrincipalRepository.GetVicePrincipalById(id);
+        if (vicePrincipal == null) return null;
+        VicePrincipalDto vicePrincipalDto = ToDto(vicePrincipal);
+        return vicePrincipalDto;
+    }
+    
+
+    /// <inheritdoc />
+
+    public IEnumerable<VicePrincipalDto> GetAllVicePrincipals()
+    {
+        return _vicePrincipalRepository.GetAllVicePrincipals().Select(x => ToDto(x));
+    }
+    
+
+    /// <inheritdoc />
+
+    public int AddVicePrincipal(CreateVicePrincipalDto vicePrincipal)
+    {
+        VicePrincipal createdVicePrincipal = ToModel(vicePrincipal);
+        _vicePrincipalRepository.AddVicePrincipal(createdVicePrincipal);
+        return createdVicePrincipal.Id;
+    }
+    
+
+    /// <inheritdoc />
+
+    public bool UpdateVicePrincipal(int id, UpdateVicePrincipalDto vicePrincipal)
+    {
+        VicePrincipal vicePrincipalToUpdate = _vicePrincipalRepository.GetVicePrincipalById(id);
+        if (vicePrincipalToUpdate == null) return false;
+        //Conversion
+        _vicePrincipalRepository.UpdateVicePrincipal(vicePrincipalToUpdate);
+        return true;
+    }
+    
+
+    /// <inheritdoc />
+
+    public bool DeleteVicePrincipal(int id)
+    {
+        VicePrincipal vicePrincipal = _vicePrincipalRepository.GetVicePrincipalById(id);
+        if (vicePrincipal == null) return false;
+        _vicePrincipalRepository.DeleteVicePrincipal(vicePrincipal);
+        return true;
+    }
+
+}

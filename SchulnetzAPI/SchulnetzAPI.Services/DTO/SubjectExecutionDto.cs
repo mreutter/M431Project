@@ -1,0 +1,20 @@
+using System.ComponentModel.DataAnnotations;
+
+namespace SchulnetzAPI.Services.DTO;
+
+public class SubjectExecutionDto
+{
+    [Required]
+    [Key]
+    public int Id { get; set; }
+
+    [Required]
+    public int TeacherId { get; set; }
+
+    [Required]
+    public int SubjectId { get; set; }
+
+    public int? Year { get; set; }
+
+
+}

@@ -1,0 +1,283 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|c:\\users\\reuttem1\\desktop\\templates\\schulnetzapi\\schulnetzapi.webapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|solutionrelative:schulnetzapi.webapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|c:\\users\\reuttem1\\desktop\\templates\\schulnetzapi\\schulnetzapi.webapi\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|solutionrelative:schulnetzapi.webapi\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|c:\\users\\reuttem1\\desktop\\templates\\schulnetzapi\\schulnetzapi.webapi\\controllers\\specialisationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|solutionrelative:schulnetzapi.webapi\\controllers\\specialisationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EB10158-5E1A-46BC-973E-7AB557BFCE45}|SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj|c:\\users\\reuttem1\\desktop\\templates\\schulnetzapi\\schulnetzapi.dataaccess\\repository\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EB10158-5E1A-46BC-973E-7AB557BFCE45}|SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj|solutionrelative:schulnetzapi.dataaccess\\repository\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|c:\\users\\reuttem1\\desktop\\templates\\schulnetzapi\\schulnetzapi.webapi\\controllers\\gradecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|solutionrelative:schulnetzapi.webapi\\controllers\\gradecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|c:\\users\\reuttem1\\desktop\\templates\\schulnetzapi\\schulnetzapi.webapi\\controllers\\examcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|solutionrelative:schulnetzapi.webapi\\controllers\\examcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|c:\\users\\reuttem1\\desktop\\templates\\schulnetzapi\\schulnetzapi.webapi\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|solutionrelative:schulnetzapi.webapi\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|c:\\users\\reuttem1\\desktop\\templates\\schulnetzapi\\schulnetzapi.webapi\\controllers\\classcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|solutionrelative:schulnetzapi.webapi\\controllers\\classcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|c:\\users\\reuttem1\\desktop\\templates\\schulnetzapi\\schulnetzapi.webapi\\controllers\\viceprincipalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|solutionrelative:schulnetzapi.webapi\\controllers\\viceprincipalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|c:\\users\\reuttem1\\desktop\\templates\\schulnetzapi\\schulnetzapi.webapi\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|solutionrelative:schulnetzapi.webapi\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|c:\\users\\reuttem1\\desktop\\templates\\schulnetzapi\\schulnetzapi.webapi\\controllers\\subjectexecutioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|solutionrelative:schulnetzapi.webapi\\controllers\\subjectexecutioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|c:\\users\\reuttem1\\desktop\\templates\\schulnetzapi\\schulnetzapi.webapi\\controllers\\subjectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|solutionrelative:schulnetzapi.webapi\\controllers\\subjectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|c:\\users\\reuttem1\\desktop\\templates\\schulnetzapi\\schulnetzapi.webapi\\controllers\\subjectattendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8760298-00D0-45C3-9848-65AAA2ED9CE5}|SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|solutionrelative:schulnetzapi.webapi\\controllers\\subjectattendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EB10158-5E1A-46BC-973E-7AB557BFCE45}|SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj|c:\\users\\reuttem1\\desktop\\templates\\schulnetzapi\\schulnetzapi.dataaccess\\model\\grade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EB10158-5E1A-46BC-973E-7AB557BFCE45}|SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj|solutionrelative:schulnetzapi.dataaccess\\model\\grade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EB10158-5E1A-46BC-973E-7AB557BFCE45}|SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj|c:\\users\\reuttem1\\desktop\\templates\\schulnetzapi\\schulnetzapi.dataaccess\\model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EB10158-5E1A-46BC-973E-7AB557BFCE45}|SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj|solutionrelative:schulnetzapi.dataaccess\\model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GradeController.cs",
+              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\GradeController.cs",
+              "RelativeDocumentMoniker": "SchulnetzAPI.WebAPI\\Controllers\\GradeController.cs",
+              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\GradeController.cs",
+              "RelativeToolTip": "SchulnetzAPI.WebAPI\\Controllers\\GradeController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCsAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T08:03:13.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ExamController.cs",
+              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\ExamController.cs",
+              "RelativeDocumentMoniker": "SchulnetzAPI.WebAPI\\Controllers\\ExamController.cs",
+              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\ExamController.cs",
+              "RelativeToolTip": "SchulnetzAPI.WebAPI\\Controllers\\ExamController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCsAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T08:03:06.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "SchulnetzAPI.WebAPI\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "SchulnetzAPI.WebAPI\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCsAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T08:02:58.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClassController.cs",
+              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\ClassController.cs",
+              "RelativeDocumentMoniker": "SchulnetzAPI.WebAPI\\Controllers\\ClassController.cs",
+              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\ClassController.cs",
+              "RelativeToolTip": "SchulnetzAPI.WebAPI\\Controllers\\ClassController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwDYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T08:02:20.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "SchulnetzAPI.WebAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "SchulnetzAPI.WebAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T08:01:39.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VicePrincipalController.cs",
+              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\VicePrincipalController.cs",
+              "RelativeDocumentMoniker": "SchulnetzAPI.WebAPI\\Controllers\\VicePrincipalController.cs",
+              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\VicePrincipalController.cs",
+              "RelativeToolTip": "SchulnetzAPI.WebAPI\\Controllers\\VicePrincipalController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T08:01:30.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TeacherController.cs",
+              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\TeacherController.cs",
+              "RelativeDocumentMoniker": "SchulnetzAPI.WebAPI\\Controllers\\TeacherController.cs",
+              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\TeacherController.cs",
+              "RelativeToolTip": "SchulnetzAPI.WebAPI\\Controllers\\TeacherController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T08:01:24.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SubjectExecutionController.cs",
+              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\SubjectExecutionController.cs",
+              "RelativeDocumentMoniker": "SchulnetzAPI.WebAPI\\Controllers\\SubjectExecutionController.cs",
+              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\SubjectExecutionController.cs",
+              "RelativeToolTip": "SchulnetzAPI.WebAPI\\Controllers\\SubjectExecutionController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCsAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T08:01:16.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SubjectController.cs",
+              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\SubjectController.cs",
+              "RelativeDocumentMoniker": "SchulnetzAPI.WebAPI\\Controllers\\SubjectController.cs",
+              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\SubjectController.cs",
+              "RelativeToolTip": "SchulnetzAPI.WebAPI\\Controllers\\SubjectController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwCsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T08:01:09.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SubjectAttendanceController.cs",
+              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\SubjectAttendanceController.cs",
+              "RelativeDocumentMoniker": "SchulnetzAPI.WebAPI\\Controllers\\SubjectAttendanceController.cs",
+              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\SubjectAttendanceController.cs",
+              "RelativeToolTip": "SchulnetzAPI.WebAPI\\Controllers\\SubjectAttendanceController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwCsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T08:00:59.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "SchulnetzAPI.WebAPI\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "SchulnetzAPI.WebAPI\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwCsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T08:00:51.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SpecialisationController.cs",
+              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\SpecialisationController.cs",
+              "RelativeDocumentMoniker": "SchulnetzAPI.WebAPI\\Controllers\\SpecialisationController.cs",
+              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\SpecialisationController.cs",
+              "RelativeToolTip": "SchulnetzAPI.WebAPI\\Controllers\\SpecialisationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:59:52.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Model\\Student.cs",
+              "RelativeDocumentMoniker": "SchulnetzAPI.DataAccess\\Model\\Student.cs",
+              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Model\\Student.cs",
+              "RelativeToolTip": "SchulnetzAPI.DataAccess\\Model\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:18:34.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Grade.cs",
+              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Model\\Grade.cs",
+              "RelativeDocumentMoniker": "SchulnetzAPI.DataAccess\\Model\\Grade.cs",
+              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Model\\Grade.cs",
+              "RelativeToolTip": "SchulnetzAPI.DataAccess\\Model\\Grade.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswBUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:14:35.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Repository\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "SchulnetzAPI.DataAccess\\Repository\\AuthRepository.cs",
+              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\Templates\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Repository\\AuthRepository.cs",
+              "RelativeToolTip": "SchulnetzAPI.DataAccess\\Repository\\AuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAtwBIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:14:13.836Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

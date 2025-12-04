@@ -1,0 +1,7 @@
+C:\Users\reuttem1\Desktop\Templates\SchulnetzAPI\SchulnetzAPI.WebAPI\obj\Debug\net8.0\SchulnetzAPI.WebAPI.csproj.AssemblyReference.cache
+C:\Users\reuttem1\Desktop\Templates\SchulnetzAPI\SchulnetzAPI.WebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\reuttem1\Desktop\Templates\SchulnetzAPI\SchulnetzAPI.WebAPI\obj\Debug\net8.0\SchulnetzAPI.WebAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\reuttem1\Desktop\Templates\SchulnetzAPI\SchulnetzAPI.WebAPI\obj\Debug\net8.0\SchulnetzAPI.WebAPI.AssemblyInfoInputs.cache
+C:\Users\reuttem1\Desktop\Templates\SchulnetzAPI\SchulnetzAPI.WebAPI\obj\Debug\net8.0\SchulnetzAPI.WebAPI.AssemblyInfo.cs
+C:\Users\reuttem1\Desktop\Templates\SchulnetzAPI\SchulnetzAPI.WebAPI\obj\Debug\net8.0\SchulnetzAPI.WebAPI.csproj.CoreCompileInputs.cache
+C:\Users\reuttem1\Desktop\Templates\SchulnetzAPI\SchulnetzAPI.WebAPI\obj\Debug\net8.0\SchulnetzAPI.WebAPI.MvcApplicationPartsAssemblyInfo.cache
