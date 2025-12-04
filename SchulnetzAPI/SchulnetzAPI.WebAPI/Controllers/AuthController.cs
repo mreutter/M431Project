@@ -1,5 +1,5 @@
-using SchulnetzAPI.Services.Service;
-using SchulnetzAPI.Services.DTO;
+using SchulnetzAPI.WebAPI.DTO;
+using SchulnetzAPI.WebAPI.Service; //Folder names
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
@@ -23,7 +23,7 @@ public class AuthController : ControllerBase //Custom Controller Auth
     [HttpPost]
     public ActionResult<LoginResponseDto?> Login(LoginRequestDto loginReq) // Custom dto
     {
-        LoginResponseDto? loginRes = _authService.VerifyUsername(loginReq); //Custom verify handling
+        LoginResponseDto? loginRes = _authService.VerifyEmail(loginReq); //Custom verify handling
         return loginRes == null ? Unauthorized() : Ok(loginRes);
     }
 }

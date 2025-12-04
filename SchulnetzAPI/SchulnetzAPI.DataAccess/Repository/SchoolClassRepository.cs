@@ -3,7 +3,7 @@ using SchulnetzAPI.DataAccess.Model;
 
 namespace SchulnetzAPI.DataAccess.Repository;
 
-public class ClassRepository : IClassRepository
+public class SchoolClassRepository : ISchoolClassRepository
 {
     private readonly DBContext _db;
 
@@ -11,46 +11,46 @@ public class ClassRepository : IClassRepository
     /// Sets the DbContext reference.
     /// </summary>
     /// <param name="db">The database context to be used for data operations.</param>
-    public ClassRepository(DBContext db)
+    public SchoolClassRepository(DBContext db)
     {
         _db = db;
     }    
 
     /// <inheritdoc />
 
-    public Class? GetClassById(int id)
+    public SchoolClass? GetSchoolClassById(int id)
     {
-        return _db.Classs.Find(id);
+        return _db.SchoolClasss.Find(id);
     }    
 
     /// <inheritdoc />
 
-    public IEnumerable<Class> GetAllClasss()
+    public IEnumerable<SchoolClass> GetAllSchoolClasss()
     {
-        return _db.Classs.ToList();
+        return _db.SchoolClasss.ToList();
     }    
 
     /// <inheritdoc />
 
-    public void AddClass(Class newClass)
+    public void AddSchoolClass(SchoolClass newSchoolClass)
     {
-        _db.Classs.Add(newClass);
+        _db.SchoolClasss.Add(newSchoolClass);
         _db.SaveChanges();
     }    
 
     /// <inheritdoc />
 
-    public void UpdateClass(Class updateClass)
+    public void UpdateSchoolClass(SchoolClass updateSchoolClass)
     {
-        _db.Classs.Update(updateClass);
+        _db.SchoolClasss.Update(updateSchoolClass);
         _db.SaveChanges();
     }    
 
     /// <inheritdoc />
 
-    public void DeleteClass(Class removeClass)
+    public void DeleteSchoolClass(SchoolClass removeSchoolClass)
     {
-        _db.Classs.Remove(removeClass);
+        _db.SchoolClasss.Remove(removeSchoolClass);
         _db.SaveChanges();
     }
 }

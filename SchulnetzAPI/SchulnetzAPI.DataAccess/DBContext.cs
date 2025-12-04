@@ -16,7 +16,7 @@ public class DBContext : DbContext
     { }
     public DbSet<Department> Departments { get; set; }
     public DbSet<VicePrincipal> VicePrincipals { get; set; }
-    public DbSet<Class> Classs { get; set; }
+    public DbSet<SchoolClass> SchoolClasss { get; set; }
     public DbSet<Student> Students { get; set; }
     public DbSet<Specialisation> Specialisations { get; set; }
     public DbSet<Teacher> Teachers { get; set; }
@@ -25,5 +25,8 @@ public class DBContext : DbContext
     public DbSet<Exam> Exams { get; set; }
     public DbSet<SubjectAttendance> SubjectAttendances { get; set; }
     public DbSet<Grade> Grades { get; set; }
+    public DbSet<Status> Statuss { get; set; }
+    public DbSet<AverageAdjustRequest> AverageAdjustRequests { get; set; }
+    public DbSet<GradeAdjustRequest> GradeAdjustRequests { get; set; }
 
 }

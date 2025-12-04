@@ -15,7 +15,7 @@ public class UpdateGradeDto
     public int SubjectAttendanceId { get; set; }
 
     [Required]
-    public string Grade { get; set; }
+    public double GradeValue { get; set; }
 
     [Required]
     public DateOnly DateOfCompletion { get; set; }

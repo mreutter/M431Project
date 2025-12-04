@@ -5,5 +5,5 @@ namespace SchulnetzAPI.DataAccess.Repository;
 public interface IAuthRepository
 {
     //Comment
-    Person? GetPersonByUsername(string username);
+    Person? GetPersonByEmail(string email);
 }

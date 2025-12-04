@@ -8,7 +8,6 @@ namespace SchulnetzAPI.WebAPI.Controllers; //Custom Path
 [Route("api/[controller]")] //Custom Route
 [ApiController]
 [Authorize]
-
 public class Specialisation : ControllerBase
 {
     private readonly ISpecialisationService _specialisationService;

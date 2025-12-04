@@ -16,9 +16,8 @@ public class AuthRepository : IAuthRepository
     }
 
     /// <inheritdoc />
-    public Teacher? GetPersonByUsername(string email)
+    public Person? GetPersonByEmail(string email)
     {
-        return _db.Teachers.FirstOrDefault(u => u.Email == email); //use Find instead?
-
+        return _db.implementTeacher / VicePrincipal either or.FirstOrDefault(u => u.Email == email); //use Find instead?
     }
 }

@@ -2,7 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace SchulnetzAPI.Services.DTO;
 
-public class UpdateClassDto
+public class UpdateSchoolClassDto
 {
     [Required]
     [Key]

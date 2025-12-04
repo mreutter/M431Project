@@ -1,5 +1,0 @@
-C:\Users\reuttem1\Desktop\Templates\SchulnetzAPI\SchulnetzAPI.Services\obj\Debug\net8.0\SchulnetzAPI.Services.csproj.AssemblyReference.cache
-C:\Users\reuttem1\Desktop\Templates\SchulnetzAPI\SchulnetzAPI.Services\obj\Debug\net8.0\SchulnetzAPI.Services.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\reuttem1\Desktop\Templates\SchulnetzAPI\SchulnetzAPI.Services\obj\Debug\net8.0\SchulnetzAPI.Services.AssemblyInfoInputs.cache
-C:\Users\reuttem1\Desktop\Templates\SchulnetzAPI\SchulnetzAPI.Services\obj\Debug\net8.0\SchulnetzAPI.Services.AssemblyInfo.cs
-C:\Users\reuttem1\Desktop\Templates\SchulnetzAPI\SchulnetzAPI.Services\obj\Debug\net8.0\SchulnetzAPI.Services.csproj.CoreCompileInputs.cache

@@ -1,12 +1,8 @@
 using System.ComponentModel.DataAnnotations;
-using System.ComponentModel.DataAnnotations.Schema;
 
-namespace SchulnetzAPI.DataAccess.Model;
+namespace SchulnetzAPI.Services.DTO;
 
-
-[Table("Class")]
-
-public class Class
+public class CreateSchoolClassDto
 {
     [Required]
     [Key]

@@ -1,0 +1,83 @@
+using SchulnetzAPI.DataAccess.Model;
+using SchulnetzAPI.DataAccess.Repository;
+using SchulnetzAPI.Services.DTO;
+
+namespace SchulnetzAPI.Services.Service;
+
+public class GradeAdjustRequestService : IGradeAdjustRequestService
+{
+    private readonly IGradeAdjustRequestRepository _gradeAdjustRequestRepository;
+
+    public GradeAdjustRequestService(IGradeAdjustRequestRepository gradeAdjustRequestRepository)
+    {
+        _gradeAdjustRequestRepository = gradeAdjustRequestRepository;
+    }
+
+    private GradeAdjustRequestDto ToDto(GradeAdjustRequest gradeAdjustRequest)
+    {
+        return new GradeAdjustRequestDto
+        {
+            //Conversion to Dto
+        };
+    }
+
+    private GradeAdjustRequest ToModel(GradeAdjustRequestDto gradeAdjustRequest)
+    {
+        return new GradeAdjustRequest
+        {
+            //Conversion to Model
+        };
+    }    
+
+    /// <inheritdoc />
+
+    public GradeAdjustRequestDto? GetGradeAdjustRequestById(int id)
+    {
+        GradeAdjustRequest? gradeAdjustRequest = _gradeAdjustRequestRepository.GetGradeAdjustRequestById(id);
+        if (gradeAdjustRequest == null) return null;
+        GradeAdjustRequestDto gradeAdjustRequestDto = ToDto(gradeAdjustRequest);
+        return gradeAdjustRequestDto;
+    }
+    
+
+    /// <inheritdoc />
+
+    public IEnumerable<GradeAdjustRequestDto> GetAllGradeAdjustRequests()
+    {
+        return _gradeAdjustRequestRepository.GetAllGradeAdjustRequests().Select(x => ToDto(x));
+    }
+    
+
+    /// <inheritdoc />
+
+    public int AddGradeAdjustRequest(CreateGradeAdjustRequestDto gradeAdjustRequest)
+    {
+        GradeAdjustRequest createdGradeAdjustRequest = ToModel(gradeAdjustRequest);
+        _gradeAdjustRequestRepository.AddGradeAdjustRequest(createdGradeAdjustRequest);
+        return createdGradeAdjustRequest.Id;
+    }
+    
+
+    /// <inheritdoc />
+
+    public bool UpdateGradeAdjustRequest(int id, UpdateGradeAdjustRequestDto gradeAdjustRequest)
+    {
+        GradeAdjustRequest gradeAdjustRequestToUpdate = _gradeAdjustRequestRepository.GetGradeAdjustRequestById(id);
+        if (gradeAdjustRequestToUpdate == null) return false;
+        //Conversion
+        _gradeAdjustRequestRepository.UpdateGradeAdjustRequest(gradeAdjustRequestToUpdate);
+        return true;
+    }
+    
+
+    /// <inheritdoc />
+
+    public bool DeleteGradeAdjustRequest(int id)
+    {
+        GradeAdjustRequest gradeAdjustRequest = _gradeAdjustRequestRepository.GetGradeAdjustRequestById(id);
+        if (gradeAdjustRequest == null) return false;
+        _gradeAdjustRequestRepository.DeleteGradeAdjustRequest(gradeAdjustRequest);
+        return true;
+    }
+
+}

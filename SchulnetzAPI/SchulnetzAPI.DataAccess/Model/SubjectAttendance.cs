@@ -18,9 +18,9 @@ public class SubjectAttendance
     [Required]
     public int StudentId { get; set; }
 
-    public string ActualAverage { get; set; }
+    public double ActualAverage { get; set; }
 
-    public string AdjustedAverage { get; set; }
+    public double AdjustedAverage { get; set; }
 
 
 }

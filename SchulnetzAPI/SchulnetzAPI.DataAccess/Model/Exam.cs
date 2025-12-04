@@ -23,7 +23,7 @@ public class Exam
     public string Description { get; set; }
 
     [Required]
-    public string Weight { get; set; }
+    public double Weight { get; set; }
 
 
 }

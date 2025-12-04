@@ -19,7 +19,7 @@ public class UpdateExamDto
     public string Description { get; set; }
 
     [Required]
-    public string Weight { get; set; }
+    public double Weight { get; set; }
 
 
 }

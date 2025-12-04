@@ -5,7 +5,7 @@ using Microsoft.Extensions.Configuration;
 
 namespace SchulnetzAPI.DataAccess;
 
-public static class DataDependency
+public static class DataAccessDependency
 {
     /// <summary>
     /// The Dependency Injection for the data access layer.
@@ -19,7 +19,7 @@ public static class DataDependency
                              ServerVersion.AutoDetect(connectionString)));
         services.AddScoped<IDepartmentRepository, DepartmentRepository>();
         services.AddScoped<IVicePrincipalRepository, VicePrincipalRepository>();
-        services.AddScoped<IClassRepository, ClassRepository>();
+        services.AddScoped<ISchoolClassRepository, SchoolClassRepository>();
         services.AddScoped<IStudentRepository, StudentRepository>();
         services.AddScoped<ISpecialisationRepository, SpecialisationRepository>();
         services.AddScoped<ITeacherRepository, TeacherRepository>();
@@ -28,6 +28,9 @@ public static class DataDependency
         services.AddScoped<IExamRepository, ExamRepository>();
         services.AddScoped<ISubjectAttendanceRepository, SubjectAttendanceRepository>();
         services.AddScoped<IGradeRepository, GradeRepository>();
+        services.AddScoped<IStatusRepository, StatusRepository>();
+        services.AddScoped<IAverageAdjustRequestRepository, AverageAdjustRequestRepository>();
+        services.AddScoped<IGradeAdjustRequestRepository, GradeAdjustRequestRepository>();
 
     }
 }

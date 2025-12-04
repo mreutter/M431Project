@@ -2,14 +2,14 @@ using System.ComponentModel.DataAnnotations;
 
 namespace SchulnetzAPI.Services.DTO;
 
-public class ClassDto
+public class StatusDto
 {
     [Required]
     [Key]
     public int Id { get; set; }
 
     [Required]
-    [MaxLength(10)]
+    [MaxLength(20)]
     public string Designation { get; set; }
 
 

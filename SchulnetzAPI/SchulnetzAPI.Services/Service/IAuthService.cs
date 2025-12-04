@@ -5,5 +5,5 @@ namespace SchulnetzAPI.Services.Service;
 public interface IAuthService
 {
     //Comment
-    public LoginResponseDto? VerifyUsername(LoginRequestDto loginReq);
+    public LoginResponseDto? VerifyEmail(LoginRequestDto loginReq);
 }

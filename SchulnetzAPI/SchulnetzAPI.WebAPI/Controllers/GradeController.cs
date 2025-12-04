@@ -8,7 +8,6 @@ namespace SchulnetzAPI.WebAPI.Controllers; //Custom Path
 [Route("api/[controller]")] //Custom Route
 [ApiController]
 [Authorize]
-
 public class Grade : ControllerBase
 {
     private readonly IGradeService _gradeService;

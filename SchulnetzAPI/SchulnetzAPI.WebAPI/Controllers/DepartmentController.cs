@@ -8,7 +8,6 @@ namespace SchulnetzAPI.WebAPI.Controllers; //Custom Path
 [Route("api/[controller]")] //Custom Route
 [ApiController]
 [Authorize]
-
 public class Department : ControllerBase
 {
     private readonly IDepartmentService _departmentService;

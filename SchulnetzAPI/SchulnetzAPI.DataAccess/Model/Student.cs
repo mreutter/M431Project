@@ -5,6 +5,7 @@ namespace SchulnetzAPI.DataAccess.Model;
 
 
 [Table("Student")]
+
 public class Student
 {
     [Required]

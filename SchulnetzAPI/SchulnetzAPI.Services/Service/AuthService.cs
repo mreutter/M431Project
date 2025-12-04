@@ -20,9 +20,9 @@ public class AuthService : IAuthService
         _config = config;
     }
 
-    public LoginResponseDto? VerifyUsername(LoginRequestDto loginReq)
+    public LoginResponseDto? VerifyEmail(LoginRequestDto loginReq)
     {
-        Person? person = _authRepository.GetPersonByUsername(loginReq.Username);
+        Person? person = _authRepository.GetPersonByEmail(loginReq.Email);
         if (person == null) return null;
 
         return new LoginResponseDto { Token = GenerateJwtToken(person) };
