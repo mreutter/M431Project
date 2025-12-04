@@ -1,4 +1,4 @@
-USE schulnetz; 
+USE schulnetzDB; 
 
 INSERT INTO Department (Designation) VALUES
 ('Gesundheit'),

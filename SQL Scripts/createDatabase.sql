@@ -1,7 +1,7 @@
 -- Deletes old Database and creates new one
-DROP DATABASE IF EXISTS schulnetz;
-CREATE DATABASE schulnetz;
-USE schulnetz;
+DROP DATABASE IF EXISTS schulnetzDB;
+CREATE DATABASE schulnetzDB;
+USE schulnetzDB;
 
 CREATE TABLE Department (
     Id INT PRIMARY KEY AUTO_INCREMENT NOT NULL,

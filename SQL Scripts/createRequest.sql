@@ -3,7 +3,7 @@ CREATE TABLE Status (
     Designation VARCHAR(20) NOT NULL
 );
 
-CREATE TABLE AdjustAverageRequest (
+CREATE TABLE AverageAdjustRequest (
     Id INT PRIMARY KEY AUTO_INCREMENT NOT NULL,
     StatusId INT NOT NULL,
     SubjectAttendanceId INT NOT NULL,
@@ -13,7 +13,7 @@ CREATE TABLE AdjustAverageRequest (
     FOREIGN KEY SubjectAttendanceId REFERENCES SubjectAttendance(Id)
 );
 
-CREATE TABLE GradeRequest (
+CREATE TABLE GradeAdjustRequest (
     Id INT PRIMARY KEY AUTO_INCREMENT NOT NULL,
     StatusId INT NOT NULL,
     SubjectAttendanceId INT NOT NULL,
