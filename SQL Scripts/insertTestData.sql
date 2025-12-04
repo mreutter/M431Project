@@ -342,23 +342,29 @@ INSERT INTO SubjectExecution (TeacherId, SubjectId, `Year`) VALUES
 (3, 4, 2025);
 
 INSERT INTO Exam (SubjectExecutionId, Designation, Description, Weight) VALUES
-(1, 'M293 HTML', 'HTML', 0.1),
-(1, 'M293 CSS', 'CSS', 0.1),
-(2, 'M293 JavaScript Teil 1', 'JavaScript', 0.1),
-(3, 'M293 JavaScript Teil 2', 'JavaScript', 0.1), 
-(3, 'M293 Projektarbeit', 'Web Design', 0.6);
+(1, 'C# Praktische Prüfung', 'Grundlagen in C#', 0.6),
+(1, 'C# Theorethische Prügung', 'Grundlagen in C#', 0.4),
 
-INSERT INTO SubjectAttendance (SubjectExecutionId, StudentId, Average) VALUES
-(1, 1, NULL),
-(1, 2, NULL),
-(2, 3, NULL),
-(3, 4, NULL),
-(3, 5, NULL);
+(2, 'JavaScript Teil 1', 'Repetition', 0.1),
+(2, 'JavaScript Teil 2', 'Repetition', 0.1),
+(2, 'CSS', 'Repetition', 0.1),
+(2, 'HTML', 'Repetition', 0.1),
+(2, 'Projekt', 'Tonys Elektro Schuppen', 0.6),
 
-INSERT INTO Grade (ExamId, SubjectAttendanceId, Grade) VALUES
-(1, 1, 5.0),
-(1, 2, 4.5),
-(2, 1, 4.0),
-(3, 3, 5.5),
-(4, 4, 5.0);
+(3, 'Grundlagen OOP', 'Objektorientierte Programmieriung anwenden', 0.3), 
+(3, 'Polymorphie', 'Polymorphie verstehen & anwenden', 0.3);
+
+INSERT INTO SubjectAttendance (SubjectExecutionId, StudentId, ActualAverage, AdjustedAverage) VALUES
+(1, 1, NULL, NULL),
+(1, 2, NULL, NULL),
+(2, 3, NULL, NULL),
+(3, 4, NULL, NULL),
+(3, 5, NULL, NULL);
+
+INSERT INTO Grade (ExamId, SubjectAttendanceId, Grade, DateOfCompletion, MissedDateCount) VALUES
+(1, 1, 5.0, "2025-11-10", 0),
+(1, 2, 4.5, "2025-12-17", 1),
+(2, 1, 4.0, "2025-12-03", 1),
+(3, 3, 5.5, "2025-12-09", 0),
+(4, 4, 5.0, "2025-11-21", 0);
 

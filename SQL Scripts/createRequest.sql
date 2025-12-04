@@ -9,8 +9,8 @@ CREATE TABLE AverageAdjustRequest (
     SubjectAttendanceId INT NOT NULL,
     AdjustedAverage DOUBLE NOT NULL,
 
-    FOREIGN KEY StatusId REFERENCES Status(Id),
-    FOREIGN KEY SubjectAttendanceId REFERENCES SubjectAttendance(Id)
+    FOREIGN KEY (StatusId) REFERENCES `Status`(Id),
+    FOREIGN KEY (SubjectAttendanceId) REFERENCES SubjectAttendance(Id)
 );
 
 CREATE TABLE GradeAdjustRequest (
@@ -19,7 +19,7 @@ CREATE TABLE GradeAdjustRequest (
     SubjectAttendanceId INT NOT NULL,
     GradeId INT NOT NULL,
     
-    FOREIGN KEY StatusId REFERENCES Status(Id),
-    FOREIGN KEY SubjectAttendanceId REFERENCES SubjectAttendance(Id),
-    FOREIGN KEY GradeId REFERENCES Grade(Id)
+    FOREIGN KEY (StatusId) REFERENCES `Status`(Id),
+    FOREIGN KEY (SubjectAttendanceId) REFERENCES SubjectAttendance(Id),
+    FOREIGN KEY (GradeId) REFERENCES Grade(Id)
 );
