@@ -278,7 +278,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 15,
+          "SelectedChildIndex": 11,
           "Children": [
             {
               "$type": "Bookmark",
@@ -326,58 +326,6 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ExamService.cs",
-              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Services\\ExamService.cs",
-              "RelativeDocumentMoniker": "Schulnetz.Client\\Services\\ExamService.cs",
-              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Services\\ExamService.cs",
-              "RelativeToolTip": "Schulnetz.Client\\Services\\ExamService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:18:09.889Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "DepartmentService.cs",
-              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Services\\DepartmentService.cs",
-              "RelativeDocumentMoniker": "Schulnetz.Client\\Services\\DepartmentService.cs",
-              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Services\\DepartmentService.cs",
-              "RelativeToolTip": "Schulnetz.Client\\Services\\DepartmentService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:15:37.363Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "CrudServiceBase.cs",
-              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Services\\CrudServiceBase.cs",
-              "RelativeDocumentMoniker": "Schulnetz.Client\\Services\\CrudServiceBase.cs",
-              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Services\\CrudServiceBase.cs",
-              "RelativeToolTip": "Schulnetz.Client\\Services\\CrudServiceBase.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAAuwEYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:14:00.438Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ClassService.cs",
-              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Services\\ClassService.cs",
-              "RelativeDocumentMoniker": "Schulnetz.Client\\Services\\ClassService.cs",
-              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Services\\ClassService.cs",
-              "RelativeToolTip": "Schulnetz.Client\\Services\\ClassService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:16:08.136Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
               "Title": "AuthService.cs",
               "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Services\\AuthService.cs",
@@ -391,6 +339,54 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExamService.cs",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Services\\ExamService.cs",
+              "RelativeDocumentMoniker": "Schulnetz.Client\\Services\\ExamService.cs",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Services\\ExamService.cs",
+              "RelativeToolTip": "Schulnetz.Client\\Services\\ExamService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:18:09.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Services\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "Schulnetz.Client\\Services\\DepartmentService.cs",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Services\\DepartmentService.cs",
+              "RelativeToolTip": "Schulnetz.Client\\Services\\DepartmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:15:37.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CrudServiceBase.cs",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Services\\CrudServiceBase.cs",
+              "RelativeDocumentMoniker": "Schulnetz.Client\\Services\\CrudServiceBase.cs",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Services\\CrudServiceBase.cs",
+              "RelativeToolTip": "Schulnetz.Client\\Services\\CrudServiceBase.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAuwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:14:00.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClassService.cs",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Services\\ClassService.cs",
+              "RelativeDocumentMoniker": "Schulnetz.Client\\Services\\ClassService.cs",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Services\\ClassService.cs",
+              "RelativeToolTip": "Schulnetz.Client\\Services\\ClassService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:16:08.136Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 5,
               "Title": "GradeAdjustmentService.cs",
               "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Services\\GradeAdjustmentService.cs",
@@ -399,8 +395,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Services\\GradeAdjustmentService.cs",
               "ViewState": "AgIAABAAAAAAAAAAAAAUwKcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:18:59.952Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:18:59.952Z"
             },
             {
               "$type": "Document",
@@ -412,8 +407,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Services\\GradeService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:18:43.025Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:18:43.025Z"
             },
             {
               "$type": "Document",
@@ -425,8 +419,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Services\\ICrudService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:13:35.259Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:13:35.259Z"
             },
             {
               "$type": "Document",
@@ -438,8 +431,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Services\\SpecialisationService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:16:34.45Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:16:34.45Z"
             },
             {
               "$type": "Document",
@@ -451,8 +443,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Services\\StudentService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:16:21.806Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:16:21.806Z"
             },
             {
               "$type": "Document",
@@ -464,8 +455,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Services\\SubjectAttendanceService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:18:25.343Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:18:25.343Z"
             },
             {
               "$type": "Document",
@@ -477,8 +467,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Services\\SubjectExecutionService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:17:53.148Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:17:53.148Z"
             },
             {
               "$type": "Document",
@@ -490,8 +479,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Services\\SubjectService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAGYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:17:30.931Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:17:30.931Z"
             },
             {
               "$type": "Document",
@@ -503,8 +491,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Services\\TeacherService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:16:50.835Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:16:50.835Z"
             },
             {
               "$type": "Document",
@@ -516,8 +503,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Services\\VicePrincipalService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:15:50.987Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:15:50.987Z"
             },
             {
               "$type": "Document",
@@ -529,8 +515,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\GradeAdjustments\\AdjustmentEdit.razor",
               "ViewState": "AgIAAC4AAAAAAAAAAAAAAEUAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:50:58.427Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:50:58.427Z"
             },
             {
               "$type": "Document",
@@ -542,8 +527,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\GradeAdjustments\\AdjustmentList.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:50:35.253Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:50:35.253Z"
             },
             {
               "$type": "Document",
@@ -555,8 +539,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\GradeApprovals\\ApprovalList.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:51:43.634Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:51:43.634Z"
             },
             {
               "$type": "Document",
@@ -568,8 +551,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\GradeApprovals\\ApprovalReview.razor",
               "ViewState": "AgIAAB8AAAAAAAAAAAAAADUAAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:52:05.395Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:52:05.395Z"
             },
             {
               "$type": "Document",
@@ -581,8 +563,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Dtos\\GradeAdjustments\\StudentModuleGradeDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:05:55.504Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:05:55.504Z"
             },
             {
               "$type": "Document",
@@ -594,8 +575,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Dtos\\VicePrincipalDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:07:02.627Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:07:02.627Z"
             },
             {
               "$type": "Document",
@@ -607,8 +587,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Dtos\\TeacherDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:08:55.786Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:08:55.786Z"
             },
             {
               "$type": "Document",
@@ -620,8 +599,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Dtos\\SubjectExecutionDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:09:52.717Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:09:52.717Z"
             },
             {
               "$type": "Document",
@@ -633,8 +611,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Dtos\\SubjectDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:09:34.711Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:09:34.711Z"
             },
             {
               "$type": "Document",
@@ -646,8 +623,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Dtos\\SubjectAttendanceDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:10:35.413Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:10:35.413Z"
             },
             {
               "$type": "Document",
@@ -659,8 +635,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Dtos\\StudentDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:07:50.982Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:07:50.982Z"
             },
             {
               "$type": "Document",
@@ -672,8 +647,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Dtos\\SpecialisationDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:08:36.556Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:08:36.556Z"
             },
             {
               "$type": "Document",
@@ -685,8 +659,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Dtos\\GradeDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:10:46.776Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:10:46.776Z"
             },
             {
               "$type": "Document",
@@ -698,8 +671,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Dtos\\ExamDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:10:17.564Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:10:17.564Z"
             },
             {
               "$type": "Document",
@@ -711,8 +683,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Dtos\\DepartmentDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:06:37.366Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:06:37.366Z"
             },
             {
               "$type": "Document",
@@ -724,8 +695,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Dtos\\ClassDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:07:26.241Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:07:26.241Z"
             },
             {
               "$type": "Document",
@@ -737,8 +707,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Dtos\\GradeAdjustments\\ModuleOverviewDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:05:37.405Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:05:37.405Z"
             },
             {
               "$type": "Document",
@@ -750,8 +719,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Dtos\\GradeAdjustments\\GradeAdjustmentStatus.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:05:16.099Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:05:16.099Z"
             },
             {
               "$type": "Document",
@@ -763,8 +731,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Dtos\\GradeAdjustments\\GradeAdjustmentRequestDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:04:55.641Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:04:55.641Z"
             },
             {
               "$type": "Document",
@@ -776,8 +743,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Dtos\\Auth\\LoginDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:01:40.848Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:01:40.848Z"
             },
             {
               "$type": "Document",
@@ -789,8 +755,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Dtos\\Auth\\LoginResponseDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:02:02.228Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:02:02.228Z"
             },
             {
               "$type": "Document",
@@ -802,8 +767,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Dtos\\Auth\\RegisterDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:03:19.349Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:03:19.349Z"
             },
             {
               "$type": "Document",
@@ -815,8 +779,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Dtos\\Auth\\RegisterResponseDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:03:46.468Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:03:46.468Z"
             },
             {
               "$type": "Document",
@@ -828,8 +791,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Dtos\\Auth\\TwoFaCodeDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:02:28.083Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:02:28.083Z"
             },
             {
               "$type": "Document",
@@ -841,8 +803,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Dtos\\Auth\\TwoFaResponseDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T20:02:56.508Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:02:56.508Z"
             },
             {
               "$type": "Document",
@@ -854,8 +815,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\VicePrincipals\\VicePrincipalList.razor",
               "ViewState": "AgIAAEIAAAAAAAAAAAAAAGYAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T20:54:22.501Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:54:22.501Z"
             },
             {
               "$type": "Document",
@@ -867,8 +827,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\VicePrincipals\\VicePrincipalEdit.razor",
               "ViewState": "AgIAAEwAAAAAAAAAAAAAAG0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:06:26.916Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:06:26.916Z"
             },
             {
               "$type": "Document",
@@ -880,8 +839,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\Teachers\\TeacherList.razor",
               "ViewState": "AgIAAGoAAAAAAAAAAAAAAIsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:42:48.353Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:42:48.353Z"
             },
             {
               "$type": "Document",
@@ -893,8 +851,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\Teachers\\TeacherEdit.razor",
               "ViewState": "AgIAAGEAAAAAAAAAAAAAAIIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:43:11.365Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:43:11.365Z"
             },
             {
               "$type": "Document",
@@ -906,8 +863,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\Subjects\\SubjectList.razor",
               "ViewState": "AgIAAC4AAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:44:03.575Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:44:03.575Z"
             },
             {
               "$type": "Document",
@@ -919,8 +875,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\Subjects\\SubjectEdit.razor",
               "ViewState": "AgIAACAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:44:30.312Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:44:30.312Z"
             },
             {
               "$type": "Document",
@@ -932,8 +887,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\SubjectExecutions\\SubjectExecutionList.razor",
               "ViewState": "AgIAAEAAAAAAAAAAAAAAAGEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:45:27.832Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:45:27.832Z"
             },
             {
               "$type": "Document",
@@ -945,8 +899,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\SubjectExecutions\\SubjectExecutionEdit.razor",
               "ViewState": "AgIAADgAAAAAAAAAAAAAAFkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:45:56.359Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:45:56.359Z"
             },
             {
               "$type": "Document",
@@ -958,8 +911,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\SubjectAttendances\\SubjectAttendanceList.razor",
               "ViewState": "AgIAAFkAAAAAAAAAAAAAAHoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:48:14.935Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:48:14.935Z"
             },
             {
               "$type": "Document",
@@ -971,8 +923,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\SubjectAttendances\\SubjectAttendanceEdit.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAHUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:48:37.235Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:48:37.235Z"
             },
             {
               "$type": "Document",
@@ -984,8 +935,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\Students\\StudentList.razor",
               "ViewState": "AgIAAEIAAAAAAAAAAAAAAGMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:08:55.321Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:08:55.321Z"
             },
             {
               "$type": "Document",
@@ -997,8 +947,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\Students\\StudentEdit.razor",
               "ViewState": "AgIAADsAAAAAAAAAAAAAAFwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:09:16.577Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:09:16.577Z"
             },
             {
               "$type": "Document",
@@ -1010,8 +959,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\Specialisations\\SpecialisationList.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:40:23.18Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:40:23.18Z"
             },
             {
               "$type": "Document",
@@ -1023,8 +971,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\Specialisations\\SpecialisationEdit.razor",
               "ViewState": "AgIAACUAAAAAAAAAAAAAAEYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:40:47.017Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:40:47.017Z"
             },
             {
               "$type": "Document",
@@ -1036,8 +983,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\Grades\\GradeEdit.razor",
               "ViewState": "AgIAAGoAAAAAAAAAAAAAAIMAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:49:46.824Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:49:46.824Z"
             },
             {
               "$type": "Document",
@@ -1049,8 +995,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\Grades\\GradeList.razor",
               "ViewState": "AgIAAGwAAAAAAAAAAAAAAI0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:49:22.618Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:49:22.618Z"
             },
             {
               "$type": "Document",
@@ -1062,8 +1007,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\Exams\\ExamList.razor",
               "ViewState": "AgIAAEkAAAAAAAAAAAAAAGoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:46:49.373Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:46:49.373Z"
             },
             {
               "$type": "Document",
@@ -1075,8 +1019,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\Exams\\ExamEdit.razor",
               "ViewState": "AgIAAEoAAAAAAAAAAAAAAFgAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:47:11.345Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:47:11.345Z"
             },
             {
               "$type": "Document",
@@ -1088,8 +1031,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\Departments\\DepartmentList.razor",
               "ViewState": "AgIAAC4AAAAAAAAAAAAAwE8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T20:24:00.196Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:24:00.196Z"
             },
             {
               "$type": "Document",
@@ -1101,8 +1043,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\Departments\\DepartmentEdit.razor",
               "ViewState": "AgIAACAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T20:24:39.499Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:24:39.499Z"
             },
             {
               "$type": "Document",
@@ -1114,8 +1055,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\Classes\\ClassList.razor",
               "ViewState": "AgIAAC4AAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:07:42.28Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:07:42.28Z"
             },
             {
               "$type": "Document",
@@ -1127,8 +1067,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\Classes\\ClassEdit.razor",
               "ViewState": "AgIAACAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:08:05.366Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:08:05.366Z"
             },
             {
               "$type": "Document",
@@ -1140,8 +1079,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\Auth\\Register.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T20:22:46.55Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:22:46.55Z"
             },
             {
               "$type": "Document",
@@ -1153,8 +1091,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\Auth\\Login.razor",
               "ViewState": "AgIAAJwAAAAAAAAAAAAAAL0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T20:22:15.455Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:22:15.455Z"
             },
             {
               "$type": "Document",
@@ -1166,8 +1103,7 @@
               "RelativeToolTip": "Schulnetz.Client\\_Imports.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T21:57:56.628Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:57:56.628Z"
             },
             {
               "$type": "Document",
@@ -1179,8 +1115,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Program.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAqwCcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T21:58:48.622Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T21:58:48.622Z"
             },
             {
               "$type": "Document",
@@ -1192,8 +1127,7 @@
               "RelativeToolTip": "Schulnetz.Client\\Pages\\Index.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-03T20:20:49.356Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T20:20:49.356Z"
             }
           ]
         },
