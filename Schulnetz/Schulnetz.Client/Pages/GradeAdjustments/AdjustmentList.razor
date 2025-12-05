@@ -1,0 +1,54 @@
+﻿@page "/gradeadjustments"
+@inject GradeAdjustmentService AdjustmentService
+@inject NavigationManager Navigation
+
+<h3>Meine Anträge zur Zeugnisnoten-Anpassung</h3>
+
+@if (isLoading)
+{
+    <p>Daten werden geladen...</p>
+}
+else
+{
+    <button class="btn btn-primary" @onclick="NewAdjustment">Neue Anpassung erfassen</button>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Lernende:r</th>
+                <th>Modul</th>
+                <th>Alte Note</th>
+                <th>Neue Note</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (GradeAdjustmentRequestDto req in adjustments)
+            {
+                <tr>
+                    <td>@req.StudentId</td>
+                    <td>@req.ModuleId</td>
+                    <td>@req.OldGrade</td>
+                    <td>@req.NewGrade</td>
+                    <td>@req.Status.ToString()</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<GradeAdjustmentRequestDto> adjustments = new List<GradeAdjustmentRequestDto>();
+    private bool isLoading = true;
+
+    protected override async Task OnInitializedAsync()
+    {
+        adjustments = await AdjustmentService.GetAllAsync();
+        isLoading = false;
+    }
+
+    private void NewAdjustment()
+    {
+        Navigation.NavigateTo("/gradeadjustments/new");
+    }
+}

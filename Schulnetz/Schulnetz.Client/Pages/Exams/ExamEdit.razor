@@ -1,0 +1,107 @@
+﻿@* Pages/Exams/ExamEdit.razor *@
+@page "/exams/new"
+@page "/exams/{Id:int}"
+
+@inject ExamService ExamService
+@inject SubjectExecutionService SubjectExecutionService
+@inject SubjectService SubjectService
+@inject NavigationManager NavigationManager
+
+<h2>@(IsNew ? "Neue Prüfung" : "Prüfung bearbeiten")</h2>
+
+@if (executions == null)
+{
+    <p>Lade Durchführungen...</p>
+}
+else
+{
+    <EditForm Model="exam" OnValidSubmit="SaveAsync">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+
+        <div class="mb-3">
+            <label class="form-label">Bezeichnung</label>
+            <InputText class="form-control" @bind-Value="exam.Designation" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Beschreibung</label>
+            <InputTextArea class="form-control" @bind-Value="exam.Description" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Gewichtung (0–1)</label>
+            <InputNumber class="form-control" @bind-Value="exam.Weight" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Fach / Jahr</label>
+            <InputSelect class="form-select" @bind-Value="exam.SubjectExecutionId">
+                <option value="">-- bitte wählen --</option>
+                @foreach (SubjectExecutionDto execution in executions)
+                {
+                    <option value="@execution.Id">@GetExecutionText(execution)</option>
+                }
+            </InputSelect>
+        </div>
+
+        <button type="submit" class="btn btn-primary me-2">Speichern</button>
+        <button type="button" class="btn btn-secondary" @onclick="Cancel">
+            Abbrechen
+        </button>
+    </EditForm>
+}
+
+@code {
+    [Parameter] public int? Id { get; set; }
+
+    private ExamDto exam = new ExamDto();
+    private List<SubjectExecutionDto>? executions;
+    private List<SubjectDto> subjects = new List<SubjectDto>();
+
+    private bool IsNew
+    {
+        get { return !Id.HasValue; }
+    }
+
+    protected override async Task OnInitializedAsync()
+    {
+        executions = await SubjectExecutionService.GetAllAsync();
+        subjects = await SubjectService.GetAllAsync();
+
+        if (!IsNew)
+        {
+            ExamDto? loaded = await ExamService.GetByIdAsync(Id!.Value);
+            if (loaded != null)
+            {
+                exam = loaded;
+            }
+        }
+    }
+
+    private string GetExecutionText(SubjectExecutionDto execution)
+    {
+        SubjectDto? subject = subjects.Find(s => s.Id == execution.SubjectId);
+        string subjectName = subject != null ? subject.Designation : "Unbekannt";
+        return subjectName + " (" + execution.Year + ")";
+    }
+
+    private async Task SaveAsync()
+    {
+        if (IsNew)
+        {
+            await ExamService.CreateAsync(exam);
+        }
+        else
+        {
+            await ExamService.UpdateAsync(Id!.Value, exam);
+        }
+
+        NavigationManager.NavigateTo("/exams");
+    }
+
+    private void Cancel()
+    {
+        NavigationManager.NavigateTo("/exams");
+    }
+}

@@ -1,0 +1,92 @@
+﻿@* Pages/Students/StudentEdit.razor *@
+@page "/students/new"
+@page "/students/{Id:int}"
+
+@inject StudentService StudentService
+@inject ClassService ClassService
+@inject NavigationManager NavigationManager
+
+<h2>@(IsNew ? "Neue lernende Person" : "Lernende Person bearbeiten")</h2>
+
+@if (classes == null)
+{
+    <p>Lade Klassen...</p>
+}
+else
+{
+    <EditForm Model="student" OnValidSubmit="SaveAsync">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+
+        <div class="mb-3">
+            <label class="form-label">Vorname</label>
+            <InputText class="form-control" @bind-Value="student.Firstname" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Nachname</label>
+            <InputText class="form-control" @bind-Value="student.Lastname" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Klasse</label>
+            <InputSelect class="form-select" @bind-Value="student.ClassId">
+                <option value="">-- bitte wählen --</option>
+                @foreach (ClassDto classDto in classes)
+                {
+                    <option value="@classDto.Id">@classDto.Designation</option>
+                }
+            </InputSelect>
+        </div>
+
+        <button type="submit" class="btn btn-primary me-2">Speichern</button>
+        <button type="button" class="btn btn-secondary" @onclick="Cancel">
+            Abbrechen
+        </button>
+    </EditForm>
+}
+
+@code {
+    [Parameter] public int? Id { get; set; }
+
+    private StudentDto student = new StudentDto();
+    private List<ClassDto>? classes;
+
+    private bool IsNew
+    {
+        get { return !Id.HasValue; }
+    }
+
+    protected override async Task OnInitializedAsync()
+    {
+        classes = await ClassService.GetAllAsync();
+
+        if (!IsNew)
+        {
+            StudentDto? loaded = await StudentService.GetByIdAsync(Id!.Value);
+            if (loaded != null)
+            {
+                student = loaded;
+            }
+        }
+    }
+
+    private async Task SaveAsync()
+    {
+        if (IsNew)
+        {
+            await StudentService.CreateAsync(student);
+        }
+        else
+        {
+            await StudentService.UpdateAsync(Id!.Value, student);
+        }
+
+        NavigationManager.NavigateTo("/students");
+    }
+
+    private void Cancel()
+    {
+        NavigationManager.NavigateTo("/students");
+    }
+}

@@ -1,0 +1,85 @@
+﻿@* Pages/Specialisations/SpecialisationList.razor
+   Liste aller Berufe / Fachrichtungen. *@
+@page "/specialisations"
+
+@using Schulnetz.Client.Dtos
+@using Schulnetz.Client.Services
+@inject SpecialisationService SpecialisationService
+@inject NavigationManager NavigationManager
+
+<h2>Fachrichtungen</h2>
+
+<button class="btn btn-primary mb-2" @onclick="CreateSpecialisation">
+    Neue Fachrichtung
+</button>
+
+@if (specialisations == null)
+{
+    <p>Lade Daten...</p>
+}
+else if (specialisations.Count == 0)
+{
+    <p>Keine Fachrichtungen vorhanden.</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Bezeichnung</th>
+                <th>Aktionen</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (SpecialisationDto specialisation in specialisations)
+            {
+                <tr>
+                    <td>@specialisation.Id</td>
+                    <td>@specialisation.Designation</td>
+                    <td>
+                        <button class="btn btn-sm btn-secondary me-1"
+                                @onclick="@(() => EditSpecialisation(specialisation.Id))">
+                            Bearbeiten
+                        </button>
+                        <button class="btn btn-sm btn-danger"
+                                @onclick="@(() => DeleteSpecialisation(specialisation.Id))">
+                            Löschen
+                        </button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    /// <summary>
+    /// Liste aller Fachrichtungen.
+    /// </summary>
+    private List<SpecialisationDto>? specialisations;
+
+    protected override async Task OnInitializedAsync()
+    {
+        specialisations = await SpecialisationService.GetAllAsync();
+    }
+
+    private void CreateSpecialisation()
+    {
+        NavigationManager.NavigateTo("/specialisations/new");
+    }
+
+    private void EditSpecialisation(int id)
+    {
+        NavigationManager.NavigateTo($"/specialisations/{id}");
+    }
+
+    private async Task DeleteSpecialisation(int id)
+    {
+        await SpecialisationService.DeleteAsync(id);
+        if (specialisations != null)
+        {
+            specialisations.RemoveAll(s => s.Id == id);
+        }
+    }
+}

@@ -1,0 +1,89 @@
+﻿@* Pages/SubjectExecutions/SubjectExecutionEdit.razor *@
+@page "/subjectexecutions/new"
+@page "/subjectexecutions/{Id:int}"
+
+@inject SubjectExecutionService SubjectExecutionService
+@inject SubjectService SubjectService
+@inject NavigationManager NavigationManager
+
+<h2>@(IsNew ? "Neue Durchführung" : "Durchführung bearbeiten")</h2>
+
+@if (subjects == null)
+{
+    <p>Lade Fächer...</p>
+}
+else
+{
+    <EditForm Model="execution" OnValidSubmit="SaveAsync">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+
+        <div class="mb-3">
+            <label class="form-label">Fach</label>
+            <InputSelect class="form-select" @bind-Value="execution.SubjectId">
+                <option value="">-- bitte wählen --</option>
+                @foreach (SubjectDto subject in subjects)
+                {
+                    <option value="@subject.Id">@subject.Designation</option>
+                }
+            </InputSelect>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Jahr</label>
+            <InputNumber class="form-control" @bind-Value="execution.Year" />
+        </div>
+
+        <button type="submit" class="btn btn-primary me-2">Speichern</button>
+        <button type="button" class="btn btn-secondary" @onclick="Cancel">
+            Abbrechen
+        </button>
+    </EditForm>
+}
+
+@code {
+    [Parameter] public int? Id { get; set; }
+
+    private SubjectExecutionDto execution = new SubjectExecutionDto();
+    private List<SubjectDto>? subjects;
+
+    private bool IsNew
+    {
+        get { return !Id.HasValue; }
+    }
+
+    protected override async Task OnInitializedAsync()
+    {
+        subjects = await SubjectService.GetAllAsync();
+
+        if (!IsNew)
+        {
+            SubjectExecutionDto? loaded =
+                await SubjectExecutionService.GetByIdAsync(Id!.Value);
+
+            if (loaded != null)
+            {
+                execution = loaded;
+            }
+        }
+    }
+
+    private async Task SaveAsync()
+    {
+        if (IsNew)
+        {
+            await SubjectExecutionService.CreateAsync(execution);
+        }
+        else
+        {
+            await SubjectExecutionService.UpdateAsync(Id!.Value, execution);
+        }
+
+        NavigationManager.NavigateTo("/subjectexecutions");
+    }
+
+    private void Cancel()
+    {
+        NavigationManager.NavigateTo("/subjectexecutions");
+    }
+}

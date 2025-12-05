@@ -1,0 +1,70 @@
+﻿@* Pages/Specialisations/SpecialisationEdit.razor
+   Formular zum Erstellen/Bearbeiten einer Fachrichtung. *@
+@page "/specialisations/new"
+@page "/specialisations/{Id:int}"
+
+@using Schulnetz.Client.Dtos
+@using Schulnetz.Client.Services
+@inject SpecialisationService SpecialisationService
+@inject NavigationManager NavigationManager
+
+<h2>@(IsNew ? "Neue Fachrichtung" : "Fachrichtung bearbeiten")</h2>
+
+<EditForm Model="specialisation" OnValidSubmit="SaveAsync">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+
+    <div class="mb-3">
+        <label class="form-label">Bezeichnung</label>
+        <InputText class="form-control" @bind-Value="specialisation.Designation" />
+    </div>
+
+    <button type="submit" class="btn btn-primary me-2">Speichern</button>
+    <button type="button" class="btn btn-secondary" @onclick="Cancel">
+        Abbrechen
+    </button>
+</EditForm>
+
+@code {
+    [Parameter] public int? Id { get; set; }
+
+    private SpecialisationDto specialisation = new SpecialisationDto();
+
+    private bool IsNew
+    {
+        get { return !Id.HasValue; }
+    }
+
+    protected override async Task OnInitializedAsync()
+    {
+        if (!IsNew)
+        {
+            SpecialisationDto? loaded =
+                await SpecialisationService.GetByIdAsync(Id!.Value);
+
+            if (loaded != null)
+            {
+                specialisation = loaded;
+            }
+        }
+    }
+
+    private async Task SaveAsync()
+    {
+        if (IsNew)
+        {
+            await SpecialisationService.CreateAsync(specialisation);
+        }
+        else
+        {
+            await SpecialisationService.UpdateAsync(Id!.Value, specialisation);
+        }
+
+        NavigationManager.NavigateTo("/specialisations");
+    }
+
+    private void Cancel()
+    {
+        NavigationManager.NavigateTo("/specialisations");
+    }
+}

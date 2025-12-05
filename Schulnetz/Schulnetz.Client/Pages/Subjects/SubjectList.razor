@@ -1,0 +1,79 @@
+﻿@* Pages/Subjects/SubjectList.razor *@
+@page "/subjects"
+
+@inject SubjectService SubjectService
+@inject NavigationManager NavigationManager
+
+<h2>Fächer</h2>
+
+<button class="btn btn-primary mb-2" @onclick="CreateSubject">
+    Neues Fach
+</button>
+
+@if (subjects == null)
+{
+    <p>Lade Daten...</p>
+}
+else if (subjects.Count == 0)
+{
+    <p>Keine Fächer vorhanden.</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Bezeichnung</th>
+                <th>Aktionen</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (SubjectDto subject in subjects)
+            {
+                <tr>
+                    <td>@subject.Id</td>
+                    <td>@subject.Designation</td>
+                    <td>
+                        <button class="btn btn-sm btn-secondary me-1"
+                                @onclick="@(() => EditSubject(subject.Id))">
+                            Bearbeiten
+                        </button>
+                        <button class="btn btn-sm btn-danger"
+                                @onclick="@(() => DeleteSubject(subject.Id))">
+                            Löschen
+                        </button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<SubjectDto>? subjects;
+
+    protected override async Task OnInitializedAsync()
+    {
+        subjects = await SubjectService.GetAllAsync();
+    }
+
+    private void CreateSubject()
+    {
+        NavigationManager.NavigateTo("/subjects/new");
+    }
+
+    private void EditSubject(int id)
+    {
+        NavigationManager.NavigateTo($"/subjects/{id}");
+    }
+
+    private async Task DeleteSubject(int id)
+    {
+        await SubjectService.DeleteAsync(id);
+        if (subjects != null)
+        {
+            subjects.RemoveAll(s => s.Id == id);
+        }
+    }
+}
