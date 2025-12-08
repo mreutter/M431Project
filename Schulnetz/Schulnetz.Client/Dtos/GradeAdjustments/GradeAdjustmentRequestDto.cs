@@ -10,4 +10,3 @@
     public int VicePrincipalId { get; set; }
     public GradeAdjustmentStatus Status { get; set; }
 }
-hierarchische Mockup

@@ -19,9 +19,17 @@ namespace Schulnetz.Client.Dtos.Auth
         /// </summary>
         public string Token { get; set; } = string.Empty;
 
+
+        /// <summary>
+        /// Rolle der aktuell angemeldeten Person (z. B. "Teacher" oder "Admin").
+        /// </summary>
+        public string Role { get; private set; } = string.Empty;
+
+
         /// <summary>
         /// Optional: Nachricht des Servers.
         /// </summary>
         public string Message { get; set; } = string.Empty;
+        public int PersonId { get; internal set; }
     }
 }

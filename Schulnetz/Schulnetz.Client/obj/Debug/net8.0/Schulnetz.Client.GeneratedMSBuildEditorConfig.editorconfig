@@ -44,10 +44,6 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2xhc3Nlc1xDbGFzc0xpc3QucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Schule/GIBZ/M431-Lindauer/Projektarbeit/M431Project/Schulnetz/Schulnetz.Client/Pages/Counter.razor]
-build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291bnRlci5yYXpvcg==
-build_metadata.AdditionalFiles.CssScope = 
-
 [C:/Schule/GIBZ/M431-Lindauer/Projektarbeit/M431Project/Schulnetz/Schulnetz.Client/Pages/Departments/DepartmentEdit.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGVwYXJ0bWVudHNcRGVwYXJ0bWVudEVkaXQucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
@@ -150,10 +146,6 @@ build_metadata.AdditionalFiles.CssScope =
 
 [C:/Schule/GIBZ/M431-Lindauer/Projektarbeit/M431Project/Schulnetz/Schulnetz.Client/Pages/VicePrincipals/VicePrincipalList.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmljZVByaW5jaXBhbHNcVmljZVByaW5jaXBhbExpc3QucmF6b3I=
-build_metadata.AdditionalFiles.CssScope = 
-
-[C:/Schule/GIBZ/M431-Lindauer/Projektarbeit/M431Project/Schulnetz/Schulnetz.Client/Pages/Weather.razor]
-build_metadata.AdditionalFiles.TargetPath = UGFnZXNcV2VhdGhlci5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Schule/GIBZ/M431-Lindauer/Projektarbeit/M431Project/Schulnetz/Schulnetz.Client/_Imports.razor]
