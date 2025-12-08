@@ -7,6 +7,10 @@
       "RelativeMoniker": "D:0:0:{408FD5CC-1F3C-B17E-F6C3-C4900DB4FAFA}|SchulnetzAPI\\SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|solutionrelative:schulnetzapi\\schulnetzapi.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{BACEA403-6B16-4EC5-BB9C-1F95272CF71F}|Schulnetz.Client\\Schulnetz.Client.csproj|c:\\users\\reuttem1\\desktop\\gibz\\m431\\schulnetz\\schulnetz.client\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BACEA403-6B16-4EC5-BB9C-1F95272CF71F}|Schulnetz.Client\\Schulnetz.Client.csproj|solutionrelative:schulnetz.client\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{408FD5CC-1F3C-B17E-F6C3-C4900DB4FAFA}|SchulnetzAPI\\SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|c:\\users\\reuttem1\\desktop\\gibz\\m431\\schulnetz\\schulnetzapi\\schulnetzapi.webapi\\schulnetzapi.webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{408FD5CC-1F3C-B17E-F6C3-C4900DB4FAFA}|SchulnetzAPI\\SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|solutionrelative:schulnetzapi\\schulnetzapi.webapi\\schulnetzapi.webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
@@ -34,8 +38,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\Schulnetz.Client\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Schulnetz.Client\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\Schulnetz.Client\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Schulnetz.Client\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-05T14:35:35.632Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -44,14 +61,14 @@
               "RelativeDocumentMoniker": "SchulnetzAPI\\SchulnetzAPI.WebAPI\\Program.cs",
               "ToolTip": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Program.cs",
               "RelativeToolTip": "SchulnetzAPI\\SchulnetzAPI.WebAPI\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFwAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAEwAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-05T14:28:39.84Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "DepartmentController.cs",
               "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\DepartmentController.cs",
               "RelativeDocumentMoniker": "SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\DepartmentController.cs",
@@ -64,7 +81,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "VicePrincipalController.cs",
               "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\VicePrincipalController.cs",
               "RelativeDocumentMoniker": "SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\VicePrincipalController.cs",
@@ -77,7 +94,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "AverageAdjustRequestService.cs",
               "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.Services\\Service\\AverageAdjustRequestService.cs",
               "RelativeDocumentMoniker": "SchulnetzAPI\\SchulnetzAPI.Services\\Service\\AverageAdjustRequestService.cs",
@@ -90,7 +107,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "AverageAdjustRequestDto.cs",
               "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\Schulnetz.Shared\\DTO\\AverageAdjustRequestDto.cs",
               "RelativeDocumentMoniker": "Schulnetz.Shared\\DTO\\AverageAdjustRequestDto.cs",
@@ -103,7 +120,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "SchulnetzAPI.WebAPI",
               "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj",
               "RelativeDocumentMoniker": "SchulnetzAPI\\SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj",

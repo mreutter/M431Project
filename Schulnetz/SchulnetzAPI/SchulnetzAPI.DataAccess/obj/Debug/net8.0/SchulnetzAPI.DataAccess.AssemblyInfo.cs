@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SchulnetzAPI.DataAccess")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+63d1f84bd3dcbefcf13d0748a2608e3bf5e69b28")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+897d670dc5625e9a9c6ce5eaa7b21ce2b62eacdc")]
 [assembly: System.Reflection.AssemblyProductAttribute("SchulnetzAPI.DataAccess")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SchulnetzAPI.DataAccess")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

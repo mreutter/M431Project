@@ -1,4 +1,4 @@
-using Schulnetz.Shared.DTO;
+using Schulnetz.Shared.DTO.Status;
 
 namespace SchulnetzAPI.Services.Service;
 

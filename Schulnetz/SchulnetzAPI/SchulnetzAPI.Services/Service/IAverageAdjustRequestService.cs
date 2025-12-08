@@ -1,4 +1,4 @@
-using Schulnetz.Shared.DTO;
+using Schulnetz.Shared.DTO.AdjustAverageRequest;
 
 namespace SchulnetzAPI.Services.Service;
 

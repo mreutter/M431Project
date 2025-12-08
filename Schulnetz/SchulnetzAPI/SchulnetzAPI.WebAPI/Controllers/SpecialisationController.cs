@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using Schulnetz.Shared.DTO; //Optional Shared Path
+using Schulnetz.Shared.DTO.Specialisation;
 using SchulnetzAPI.Services.Service; //Custom Folder name
 
 namespace SchulnetzAPI.WebAPI.Controllers; //Custom Path

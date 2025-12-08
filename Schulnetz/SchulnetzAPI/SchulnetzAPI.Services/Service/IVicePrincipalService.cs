@@ -1,4 +1,4 @@
-using Schulnetz.Shared.DTO;
+using Schulnetz.Shared.DTO.VicePrincipal;
 
 namespace SchulnetzAPI.Services.Service;
 
