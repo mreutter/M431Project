@@ -2,6 +2,7 @@ using SchulnetzAPI.DataAccess.Repository;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Configuration;
+using SchulnetzAPI.DataAccess.Repository.Abstract;
 
 namespace SchulnetzAPI.DataAccess;
 

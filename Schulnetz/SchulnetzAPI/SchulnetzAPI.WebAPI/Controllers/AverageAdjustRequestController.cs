@@ -1,7 +1,8 @@
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Schulnetz.Shared.DTO.AdjustAverageRequest;
-using SchulnetzAPI.Services.Service; //Custom Folder name
+using SchulnetzAPI.Services.Service;
+using SchulnetzAPI.Services.Service.Abstract; //Custom Folder name
 
 namespace SchulnetzAPI.WebAPI.Controllers; //Custom Path
 

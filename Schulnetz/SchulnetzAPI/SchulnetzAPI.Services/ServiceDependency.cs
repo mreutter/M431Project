@@ -2,6 +2,7 @@ using SchulnetzAPI.DataAccess;
 using SchulnetzAPI.Services.Service;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using SchulnetzAPI.Services.Service.Abstract;
 
 namespace SchulnetzAPI.Services;
 

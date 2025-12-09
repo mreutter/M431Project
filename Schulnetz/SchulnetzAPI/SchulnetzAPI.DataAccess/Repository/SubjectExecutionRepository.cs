@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using SchulnetzAPI.DataAccess.Model;
+using SchulnetzAPI.DataAccess.Repository.Abstract;
 
 namespace SchulnetzAPI.DataAccess.Repository;
 
@@ -47,5 +48,12 @@ public class SubjectExecutionRepository : ISubjectExecutionRepository
     {
         _db.SubjectExecutions.Remove(removeSubjectExecution);
         _db.SaveChanges();
+    }
+
+    public IEnumerable<SubjectExecution> GetSubjectExecutionsByTeacherId(int id)
+    {
+        return _db.SubjectExecutions 
+            .Where(t => t.TeacherId == id)  // filters courses
+            .ToList();
     }
 }

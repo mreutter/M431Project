@@ -1,7 +1,8 @@
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Schulnetz.Shared.DTO.SubjectExecution;
-using SchulnetzAPI.Services.Service; //Custom Folder name
+using SchulnetzAPI.Services.Service;
+using SchulnetzAPI.Services.Service.Abstract; //Custom Folder name
 
 namespace SchulnetzAPI.WebAPI.Controllers; //Custom Path
 
@@ -57,4 +58,9 @@ public class SubjectExecution : ControllerBase
         return _subjectExecutionService.DeleteSubjectExecution(id) ? NoContent() : NotFound();
     }
 
+    [HttpGet("ByTeacherId/{id}")]
+    public ActionResult<IEnumerable<SubjectExecutionDto>> GetSubjectExecutionsByTeacherId(int id)
+    {
+        return Ok(_subjectExecutionService.GetSubjectExecutionsByTeacherId(id));
+    }
 }

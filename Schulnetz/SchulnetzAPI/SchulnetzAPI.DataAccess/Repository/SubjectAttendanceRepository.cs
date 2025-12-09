@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using SchulnetzAPI.DataAccess.Model;
+using SchulnetzAPI.DataAccess.Repository.Abstract;
 
 namespace SchulnetzAPI.DataAccess.Repository;
 

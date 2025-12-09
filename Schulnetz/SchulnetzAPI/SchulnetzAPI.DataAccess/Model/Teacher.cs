@@ -11,7 +11,7 @@ public class Teacher
     [Required]
     [Key]
     public int Id { get; set; }
-
+    
     [Required]
     public int VicePrincipalId { get; set; }
 
@@ -32,6 +32,4 @@ public class Teacher
     [EmailAddress]
     [MaxLength(100)]
     public string Email { get; set; }
-
-
 }

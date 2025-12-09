@@ -1,6 +1,7 @@
 using SchulnetzAPI.DataAccess.Model;
-using SchulnetzAPI.DataAccess.Repository;
 using Schulnetz.Shared.DTO.SchoolClass;
+using SchulnetzAPI.DataAccess.Repository.Abstract;
+using SchulnetzAPI.Services.Service.Abstract;
 
 namespace SchulnetzAPI.Services.Service;
 
