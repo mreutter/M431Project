@@ -1,5 +1,73 @@
 [
   {
+    "ContainingType": "SchulnetzAPI.WebAPI.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/Auth",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loginReq",
+        "Type": "Schulnetz.Shared.DTO.Auth.LoginRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Schulnetz.Shared.DTO.Auth.LoginResponseDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SchulnetzAPI.WebAPI.Controllers.AuthController",
+    "Method": "InviteTeacher",
+    "RelativePath": "api/Auth/InviteTeacher",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Schulnetz.Shared.DTO.Auth.CreateTeacherInviteRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Schulnetz.Shared.DTO.Auth.CreateTeacherInviteResponseDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SchulnetzAPI.WebAPI.Controllers.AuthController",
+    "Method": "RegisterTeacher",
+    "RelativePath": "api/Auth/RegisterTeacher",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Schulnetz.Shared.DTO.Auth.RegisterTeacherRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "SchulnetzAPI.WebAPI.Controllers.AverageAdjustRequest",
     "Method": "GetAllAverageAdjustRequests",
     "RelativePath": "api/AverageAdjustRequest",
@@ -9,7 +77,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[Schulnetz.Shared.DTO.AdjustAverageRequest.AverageAdjustRequestDto, Schulnetz.Shared, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[Schulnetz.Shared.DTO.Common.IdDto\u00601[[Schulnetz.Shared.DTO.AdjustAverageRequest.AverageAdjustRequestDto, Schulnetz.Shared, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Schulnetz.Shared, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -28,46 +96,9 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "averageAdjustRequest",
+        "Name": "dto",
         "Type": "Schulnetz.Shared.DTO.AdjustAverageRequest.CreateAverageAdjustRequestDto",
         "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "SchulnetzAPI.WebAPI.Controllers.AverageAdjustRequest",
-    "Method": "UpdateAverageAdjustRequest",
-    "RelativePath": "api/AverageAdjustRequest",
-    "HttpMethod": "PUT",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "id",
-        "Type": "System.Int32",
-        "IsRequired": false
-      },
-      {
-        "Name": "averageAdjustRequest",
-        "Type": "Schulnetz.Shared.DTO.AdjustAverageRequest.UpdateAverageAdjustRequestDto",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "SchulnetzAPI.WebAPI.Controllers.AverageAdjustRequest",
-    "Method": "DeleteAverageAdjustRequest",
-    "RelativePath": "api/AverageAdjustRequest",
-    "HttpMethod": "DELETE",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "id",
-        "Type": "System.Int32",
-        "IsRequired": false
       }
     ],
     "ReturnTypes": []
@@ -89,6 +120,104 @@
     "ReturnTypes": [
       {
         "Type": "Schulnetz.Shared.DTO.AdjustAverageRequest.AverageAdjustRequestDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SchulnetzAPI.WebAPI.Controllers.AverageAdjustRequest",
+    "Method": "UpdateAverageAdjustRequest",
+    "RelativePath": "api/AverageAdjustRequest/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Schulnetz.Shared.DTO.AdjustAverageRequest.UpdateAverageAdjustRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SchulnetzAPI.WebAPI.Controllers.AverageAdjustRequest",
+    "Method": "DeleteAverageAdjustRequest",
+    "RelativePath": "api/AverageAdjustRequest/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SchulnetzAPI.WebAPI.Controllers.AverageAdjustRequest",
+    "Method": "Decide",
+    "RelativePath": "api/AverageAdjustRequest/{id}/Decide",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "approve",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SchulnetzAPI.WebAPI.Controllers.AverageAdjustRequest",
+    "Method": "My",
+    "RelativePath": "api/AverageAdjustRequest/My",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[Schulnetz.Shared.DTO.Common.IdDto\u00601[[Schulnetz.Shared.DTO.AdjustAverageRequest.AverageAdjustRequestDto, Schulnetz.Shared, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Schulnetz.Shared, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SchulnetzAPI.WebAPI.Controllers.AverageAdjustRequest",
+    "Method": "Pending",
+    "RelativePath": "api/AverageAdjustRequest/Pending",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[Schulnetz.Shared.DTO.Common.IdDto\u00601[[Schulnetz.Shared.DTO.AdjustAverageRequest.AverageAdjustRequestDto, Schulnetz.Shared, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Schulnetz.Shared, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",

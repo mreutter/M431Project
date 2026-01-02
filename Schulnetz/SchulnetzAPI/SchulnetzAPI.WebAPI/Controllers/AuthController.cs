@@ -1,30 +1,37 @@
-/*using SchulnetzAPI.WebAPI.DTO;
-using SchulnetzAPI.WebAPI.Service; //Folder names
+using Schulnetz.Shared.DTO.Auth;
+using SchulnetzAPI.Services.Service.Abstract;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
-namespace SchulnetzAPI.WebAPI.Controllers; //Controller Folder name
+namespace SchulnetzAPI.WebAPI.Controllers;
 
 [ApiController]
-[Route("api/[controller]")] // Custom route
-public class AuthController : ControllerBase //Custom Controller Auth 
+[Route("api/[controller]")]
+public class AuthController : ControllerBase
 {
     private readonly IAuthService _authService;
-    
-    /// <summary>
-    /// Constructor to enable the dependency injection of <see cref="AuthService"/>.
-    /// </summary>
-    /// <param name="authService">The reference to the AuthService.</param>
-    public AuthController(IAuthService authService)
-    {
-        _authService = authService;
-    }
+
+    public AuthController(IAuthService authService) => _authService = authService;
 
     [HttpPost]
-    public ActionResult<LoginResponseDto?> Login(LoginRequestDto loginReq) // Custom dto
+    public ActionResult<LoginResponseDto?> Login(LoginRequestDto loginReq)
     {
-        LoginResponseDto? loginRes = _authService.VerifyEmail(loginReq); //Custom verify handling
+        var loginRes = _authService.VerifyCredentials(loginReq);
         return loginRes == null ? Unauthorized() : Ok(loginRes);
     }
+
+    // NEU: Teacher Registrierung
+    [HttpPost("RegisterTeacher")]
+    public IActionResult RegisterTeacher([FromBody] RegisterTeacherRequestDto dto)
+        => _authService.RegisterTeacher(dto) ? Ok() : BadRequest("Registration failed.");
+
+    //  NEU: Invite erstellen (nur VicePrincipal)
+    [Authorize(Roles = "VicePrincipal")]
+    [HttpPost("InviteTeacher")]
+    public ActionResult<CreateTeacherInviteResponseDto> InviteTeacher([FromBody] CreateTeacherInviteRequestDto dto)
+    {
+
+        var res = _authService.CreateTeacherInvite(dto);
+        return res == null ? NotFound("Teacher not found") : Ok(res);
+    }
 }
-*/

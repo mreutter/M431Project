@@ -1,23 +1,41 @@
-using SchulnetzAPI.DataAccess.Repository;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
+using SchulnetzAPI.DataAccess.Repository;
 using SchulnetzAPI.DataAccess.Repository.Abstract;
 
 namespace SchulnetzAPI.DataAccess;
 
+/// <summary>
+/// public: Zentrale Dependency-Injection-Konfiguration
+/// für den gesamten DataAccess-Layer (Repositories + DBContext).
+/// </summary>
 public static class DataAccessDependency
 {
     /// <summary>
-    /// The Dependency Injection for the data access layer.
+    /// public: Registriert DBContext und alle Repositories
+    /// für Dependency Injection.
     /// </summary>
     public static void AddDataAccessLayer(this IServiceCollection services, IConfiguration config)
     {
-        string connectionString = config.GetConnectionString("DefaultConnection"); //Conflicting with other option (store connectionstring depends on setting this here does not)
+        // =========================
+        // Datenbank / DBContext
+        // =========================
+
+        string connectionString =
+            config.GetConnectionString("DefaultConnection")
+            ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
 
         services.AddDbContext<DBContext>(options =>
-            options.UseMySql(connectionString,
-                             ServerVersion.AutoDetect(connectionString)));
+            options.UseMySql(
+                connectionString,
+                ServerVersion.AutoDetect(connectionString)
+            )
+        );
+
+        // =========================
+        // Stammdaten-Repositories
+        // =========================
 
         services.AddScoped<IDepartmentRepository, DepartmentRepository>();
         services.AddScoped<IVicePrincipalRepository, VicePrincipalRepository>();
@@ -31,7 +49,37 @@ public static class DataAccessDependency
         services.AddScoped<ISubjectAttendanceRepository, SubjectAttendanceRepository>();
         services.AddScoped<IGradeRepository, GradeRepository>();
         services.AddScoped<IStatusRepository, StatusRepository>();
+
+        // =========================
+        // Adjust-Request Repositories
+        // =========================
+
         services.AddScoped<IAverageAdjustRequestRepository, AverageAdjustRequestRepository>();
         services.AddScoped<IGradeAdjustRequestRepository, GradeAdjustRequestRepository>();
+
+        // =========================
+        // NEU: Auth / Security Repositories
+        // =========================
+
+        /// <summary>
+        /// UserAccountRepository:
+        /// - Login
+        /// - Passwort-Hash
+        /// - Rollen (Teacher / VicePrincipal)
+        /// </summary>
+        services.AddScoped<IUserAccountRepository, UserAccountRepository>();
+
+        /// <summary>
+        /// TeacherInviteRepository:
+        /// - Invite-Code für sichere Registrierung
+        /// - verhindert Fake-Lehrer-Accounts
+        /// </summary>
+        services.AddScoped<ITeacherInviteRepository, TeacherInviteRepository>();
+
+        /// <summary>
+        /// AuthRepository (falls noch genutzt, z.B. Legacy / Hilfsmethoden).
+        /// Kann später entfernt werden, wenn AuthService alles übernimmt.
+        /// </summary>
+        services.AddScoped<IAuthRepository, AuthRepository>();
     }
 }

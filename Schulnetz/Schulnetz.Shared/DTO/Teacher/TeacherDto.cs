@@ -4,7 +4,7 @@ namespace Schulnetz.Shared.DTO.Teacher;
 
 public class TeacherDto
 {
-    
+    public int Id { get; set; }
     [Required]
     public int VicePrincipalId { get; set; }
     public int? SecondaryVicePrincipal { get; set; }

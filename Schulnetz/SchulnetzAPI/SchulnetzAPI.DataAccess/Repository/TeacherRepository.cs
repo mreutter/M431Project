@@ -48,5 +48,23 @@ public class TeacherRepository : ITeacherRepository
     {
         _db.Teachers.Remove(removeTeacher);
         _db.SaveChanges();
+
     }
+
+
+
+    public Teacher? GetByEmail(string email)
+    {
+        email = email.Trim();
+
+        return _db.Teachers
+            .AsNoTracking()
+            .FirstOrDefault(t => t.Email == email);
+    }
+
+    public void Save()
+    {
+        _db.SaveChanges();
+    }
+
 }

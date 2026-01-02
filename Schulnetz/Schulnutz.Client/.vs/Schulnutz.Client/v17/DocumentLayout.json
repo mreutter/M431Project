@@ -1,0 +1,233 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnutz.Client\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2442B2CC-DCAD-1298-7328-CCA1E5218CAE}|..\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|c:\\schule\\gibz\\m431-lindauer\\schulnetz\\schulnetzapi\\schulnetzapi.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E835BA-6AF1-4893-B506-3976FE4A063D}|Schulnutz.Client\\Schulnutz.Client.csproj|c:\\schule\\gibz\\m431-lindauer\\schulnetz\\schulnutz.client\\schulnutz.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E835BA-6AF1-4893-B506-3976FE4A063D}|Schulnutz.Client\\Schulnutz.Client.csproj|solutionrelative:schulnutz.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E835BA-6AF1-4893-B506-3976FE4A063D}|Schulnutz.Client\\Schulnutz.Client.csproj|c:\\schule\\gibz\\m431-lindauer\\schulnetz\\schulnutz.client\\schulnutz.client\\schulnutz.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E1E835BA-6AF1-4893-B506-3976FE4A063D}|Schulnutz.Client\\Schulnutz.Client.csproj|solutionrelative:schulnutz.client\\schulnutz.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E835BA-6AF1-4893-B506-3976FE4A063D}|Schulnutz.Client\\Schulnutz.Client.csproj|c:\\schule\\gibz\\m431-lindauer\\schulnetz\\schulnutz.client\\schulnutz.client\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1E835BA-6AF1-4893-B506-3976FE4A063D}|Schulnutz.Client\\Schulnutz.Client.csproj|solutionrelative:schulnutz.client\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E835BA-6AF1-4893-B506-3976FE4A063D}|Schulnutz.Client\\Schulnutz.Client.csproj|c:\\schule\\gibz\\m431-lindauer\\schulnetz\\schulnutz.client\\schulnutz.client\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1E835BA-6AF1-4893-B506-3976FE4A063D}|Schulnutz.Client\\Schulnutz.Client.csproj|solutionrelative:schulnutz.client\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E835BA-6AF1-4893-B506-3976FE4A063D}|Schulnutz.Client\\Schulnutz.Client.csproj|c:\\schule\\gibz\\m431-lindauer\\schulnetz\\schulnutz.client\\schulnutz.client\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1E835BA-6AF1-4893-B506-3976FE4A063D}|Schulnutz.Client\\Schulnutz.Client.csproj|solutionrelative:schulnutz.client\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E835BA-6AF1-4893-B506-3976FE4A063D}|Schulnutz.Client\\Schulnutz.Client.csproj|c:\\schule\\gibz\\m431-lindauer\\schulnetz\\schulnutz.client\\schulnutz.client\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1E835BA-6AF1-4893-B506-3976FE4A063D}|Schulnutz.Client\\Schulnutz.Client.csproj|solutionrelative:schulnutz.client\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "..\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Program.cs",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Program.cs",
+              "RelativeToolTip": "..\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T19:29:09.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Schulnutz.Client.csproj",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnutz.Client\\Schulnutz.Client\\Schulnutz.Client.csproj",
+              "RelativeDocumentMoniker": "Schulnutz.Client\\Schulnutz.Client.csproj",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnutz.Client\\Schulnutz.Client\\Schulnutz.Client.csproj",
+              "RelativeToolTip": "Schulnutz.Client\\Schulnutz.Client.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-02T19:17:27.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnutz.Client\\Schulnutz.Client\\Program.cs",
+              "RelativeDocumentMoniker": "Schulnutz.Client\\Program.cs",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnutz.Client\\Schulnutz.Client\\Program.cs",
+              "RelativeToolTip": "Schulnutz.Client\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwCgAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T19:16:36.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnutz.Client\\Schulnutz.Client\\App.razor",
+              "RelativeDocumentMoniker": "Schulnutz.Client\\App.razor",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnutz.Client\\Schulnutz.Client\\App.razor",
+              "RelativeToolTip": "Schulnutz.Client\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T19:16:23.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnutz.Client\\Schulnutz.Client\\_Imports.razor",
+              "RelativeDocumentMoniker": "Schulnutz.Client\\_Imports.razor",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnutz.Client\\Schulnutz.Client\\_Imports.razor",
+              "RelativeToolTip": "Schulnutz.Client\\_Imports.razor",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowBIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T19:16:14.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnutz.Client\\Schulnutz.Client\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "Schulnutz.Client\\Pages\\Home.razor",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnutz.Client\\Schulnutz.Client\\Pages\\Home.razor",
+              "RelativeToolTip": "Schulnutz.Client\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T19:15:25.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnutz.Client\\Schulnutz.Client\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Schulnutz.Client\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnutz.Client\\Schulnutz.Client\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Schulnutz.Client\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T19:14:28.884Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1287,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{320fd13f-632f-4b16-9527-a1adfe555f6c}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{ca8cc5c7-0231-406a-95cd-aa5ed6ac0190}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1441,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{5a4e9529-b6a0-46b5-be4f-0f0b239bc0eb}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

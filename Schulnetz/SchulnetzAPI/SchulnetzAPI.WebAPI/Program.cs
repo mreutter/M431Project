@@ -4,6 +4,7 @@ using System.Text;
 using Microsoft.OpenApi.Models;
 using SchulnetzAPI.Services;
 
+
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddCors(options =>
@@ -11,11 +12,13 @@ builder.Services.AddCors(options =>
     options.AddPolicy("AllowWeb",
         policy =>
         {
-            policy.WithOrigins("https://localhost:44378")
+            policy.WithOrigins("https://localhost:7003")
                   .AllowAnyHeader()
                   .AllowAnyMethod();
         });
 });
+
+
 
 builder.Services.AddControllers();
 builder.Services.AddServiceLayer(builder.Configuration);builder.Services.AddAuthentication(options =>

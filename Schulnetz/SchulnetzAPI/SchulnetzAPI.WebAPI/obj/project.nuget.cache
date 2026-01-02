@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "WFJpy5oltX8=",
-  "success": false,
-  "projectFilePath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj",
+  "dgSpecHash": "VgrXgiAqs+4=",
+  "success": true,
+  "projectFilePath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\sayid\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\8.0.21\\microsoft.aspnetcore.authentication.jwtbearer.8.0.21.nupkg.sha512",
     "C:\\Users\\sayid\\.nuget\\packages\\microsoft.entityframeworkcore\\9.0.0\\microsoft.entityframeworkcore.9.0.0.nupkg.sha512",
@@ -46,17 +46,5 @@
     "C:\\Users\\sayid\\.nuget\\packages\\system.diagnostics.diagnosticsource\\9.0.0\\system.diagnostics.diagnosticsource.9.0.0.nupkg.sha512",
     "C:\\Users\\sayid\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.14.0\\system.identitymodel.tokens.jwt.8.14.0.nupkg.sha512"
   ],
-  "logs": [
-    {
-      "code": "NU1104",
-      "level": "Error",
-      "message": "Unable to find project 'C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz.Client\\Schulnetz.Client.csproj'. Check that the project reference is valid and that the project file exists.",
-      "projectPath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj",
-      "filePath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj",
-      "libraryId": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz.Client\\Schulnetz.Client.csproj",
-      "targetGraphs": [
-        "net8.0"
-      ]
-    }
-  ]
+  "logs": []
 }

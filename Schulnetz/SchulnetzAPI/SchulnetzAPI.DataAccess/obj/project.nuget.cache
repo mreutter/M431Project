@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "uCc/UImq4KQ=",
+  "dgSpecHash": "iAryOkVY5qo=",
   "success": true,
-  "projectFilePath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj",
+  "projectFilePath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\sayid\\.nuget\\packages\\microsoft.entityframeworkcore\\9.0.0\\microsoft.entityframeworkcore.9.0.0.nupkg.sha512",
     "C:\\Users\\sayid\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\9.0.0\\microsoft.entityframeworkcore.abstractions.9.0.0.nupkg.sha512",

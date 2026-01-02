@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Shared\\Schulnetz.Shared.csproj",
+      "projectUniqueName": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnetz.Shared\\Schulnetz.Shared.csproj",
       "projectName": "Schulnetz.Shared",
-      "projectPath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Shared\\Schulnetz.Shared.csproj",
+      "projectPath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnetz.Shared\\Schulnetz.Shared.csproj",
       "packagesPath": "C:\\Users\\sayid\\.nuget\\packages\\",
-      "outputPath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Shared\\obj\\",
+      "outputPath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnetz.Shared\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -25,4 +25,10 @@ public interface ITeacherRepository
     /// </summary>
     /// <param name="removeTeacher"> The Teacher to remove. </param>
     void DeleteTeacher(Teacher removeTeacher);
+
+    /// <summary>
+    /// Liefert einen Teacher anhand der Email (oder null).
+    /// Wird für Registrierung & Invite benötigt.
+    /// </summary>
+    Teacher? GetByEmail(string email);
 }

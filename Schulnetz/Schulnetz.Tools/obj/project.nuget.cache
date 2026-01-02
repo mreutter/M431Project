@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "dgSpecHash": "G+E5Ngp3CG0=",
+  "success": false,
+  "projectFilePath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnetz.Tools\\Schulnetz.Tools.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1105",
+      "level": "Error",
+      "message": "Unable to find project information for 'C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.Services\\SchulnetzAPI.Services.csproj'. If you are using Visual Studio, this may be because the project is unloaded or not part of the current solution so run a restore from the command-line. Otherwise, the project file may be invalid or missing targets required for restore.",
+      "projectPath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnetz.Tools\\Schulnetz.Tools.csproj",
+      "filePath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnetz.Tools\\Schulnetz.Tools.csproj",
+      "libraryId": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.Services\\SchulnetzAPI.Services.csproj",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1105",
+      "level": "Error",
+      "message": "Unable to find project information for 'C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj'. If you are using Visual Studio, this may be because the project is unloaded or not part of the current solution so run a restore from the command-line. Otherwise, the project file may be invalid or missing targets required for restore.",
+      "projectPath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnetz.Tools\\Schulnetz.Tools.csproj",
+      "filePath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnetz.Tools\\Schulnetz.Tools.csproj",
+      "libraryId": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1105",
+      "level": "Error",
+      "message": "Unable to find project information for 'C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj'. If you are using Visual Studio, this may be because the project is unloaded or not part of the current solution so run a restore from the command-line. Otherwise, the project file may be invalid or missing targets required for restore.",
+      "projectPath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnetz.Tools\\Schulnetz.Tools.csproj",
+      "filePath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnetz.Tools\\Schulnetz.Tools.csproj",
+      "libraryId": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1104",
+      "level": "Error",
+      "message": "Unable to find project 'C:\\Schule\\Schulnetz.Client\\Schulnetz.Client.csproj'. Check that the project reference is valid and that the project file exists.",
+      "projectPath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnetz.Tools\\Schulnetz.Tools.csproj",
+      "filePath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\Schulnetz.Tools\\Schulnetz.Tools.csproj",
+      "libraryId": "C:\\Schule\\Schulnetz.Client\\Schulnetz.Client.csproj",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}
