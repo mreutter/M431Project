@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\Schulnetz.Shared\\Schulnetz.Shared.csproj": {}
+    "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Shared\\Schulnetz.Shared.csproj": {}
   },
   "projects": {
-    "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\Schulnetz.Shared\\Schulnetz.Shared.csproj": {
+    "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Shared\\Schulnetz.Shared.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\Schulnetz.Shared\\Schulnetz.Shared.csproj",
+        "projectUniqueName": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Shared\\Schulnetz.Shared.csproj",
         "projectName": "Schulnetz.Shared",
-        "projectPath": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\Schulnetz.Shared\\Schulnetz.Shared.csproj",
-        "packagesPath": "C:\\Users\\reuttem1\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\Schulnetz.Shared\\obj\\",
+        "projectPath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Shared\\Schulnetz.Shared.csproj",
+        "packagesPath": "C:\\Users\\sayid\\.nuget\\packages\\",
+        "outputPath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Shared\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\reuttem1\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\sayid\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],

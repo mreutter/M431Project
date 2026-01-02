@@ -1,0 +1,23 @@
+﻿@page "/logout"
+@using Microsoft.AspNetCore.Authorization
+@using Microsoft.AspNetCore.Components.Authorization
+@attribute [Authorize(Roles = "Teacher,VicePrincipal")]
+
+@inject Schulnetz.Client.Auth.TokenStorage TokenStorage
+@inject AuthenticationStateProvider AuthState
+@inject NavigationManager Nav
+
+
+
+<h3>Logout</h3>
+<button @onclick="DoLogout">Logout</button>
+
+@code {
+    async Task DoLogout()
+    {
+        await TokenStorage.RemoveTokenAsync();
+        if (AuthState is Schulnetz.Client.Auth.JwtAuthStateProvider p)
+            p.NotifyAuthChanged();
+        Nav.NavigateTo("/");
+    }
+}

@@ -4,13 +4,7 @@
     "Projects": [
       {
         "Path": "Schulnetz.Client\\Schulnetz.Client.csproj",
-        "Action": "Start",
-        "DebugTarget": "IIS Express"
-      },
-      {
-        "Path": "SchulnetzAPI\\SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj",
-        "Action": "Start",
-        "DebugTarget": "https"
+        "Action": "Start"
       }
     ]
   }

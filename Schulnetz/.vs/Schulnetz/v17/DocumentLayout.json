@@ -1,45 +1,73 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\",
+  "WorkspaceRootPath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7FF3A245-C592-4779-9F64-6209A3323C28}|Schulnetz.Shared\\Schulnetz.Shared.csproj|c:\\users\\reuttem1\\desktop\\gibz\\m431\\schulnetz\\schulnetz.shared\\dto\\auth\\verificationcodedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{BACEA403-6B16-4EC5-BB9C-1F95272CF71F}|Schulnetz.Client\\Schulnetz.Client.csproj|c:\\schule\\gibz\\m431-lindauer\\projektarbeit\\m431project\\schulnetz\\schulnetz.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BACEA403-6B16-4EC5-BB9C-1F95272CF71F}|Schulnetz.Client\\Schulnetz.Client.csproj|solutionrelative:schulnetz.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BACEA403-6B16-4EC5-BB9C-1F95272CF71F}|Schulnetz.Client\\Schulnetz.Client.csproj|c:\\schule\\gibz\\m431-lindauer\\projektarbeit\\m431project\\schulnetz\\schulnetz.client\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BACEA403-6B16-4EC5-BB9C-1F95272CF71F}|Schulnetz.Client\\Schulnetz.Client.csproj|solutionrelative:schulnetz.client\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BACEA403-6B16-4EC5-BB9C-1F95272CF71F}|Schulnetz.Client\\Schulnetz.Client.csproj|c:\\schule\\gibz\\m431-lindauer\\projektarbeit\\m431project\\schulnetz\\schulnetz.client\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BACEA403-6B16-4EC5-BB9C-1F95272CF71F}|Schulnetz.Client\\Schulnetz.Client.csproj|solutionrelative:schulnetz.client\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BACEA403-6B16-4EC5-BB9C-1F95272CF71F}|Schulnetz.Client\\Schulnetz.Client.csproj|c:\\schule\\gibz\\m431-lindauer\\projektarbeit\\m431project\\schulnetz\\schulnetz.client\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BACEA403-6B16-4EC5-BB9C-1F95272CF71F}|Schulnetz.Client\\Schulnetz.Client.csproj|solutionrelative:schulnetz.client\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BACEA403-6B16-4EC5-BB9C-1F95272CF71F}|Schulnetz.Client\\Schulnetz.Client.csproj|c:\\schule\\gibz\\m431-lindauer\\projektarbeit\\m431project\\schulnetz\\schulnetz.client\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BACEA403-6B16-4EC5-BB9C-1F95272CF71F}|Schulnetz.Client\\Schulnetz.Client.csproj|solutionrelative:schulnetz.client\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BACEA403-6B16-4EC5-BB9C-1F95272CF71F}|Schulnetz.Client\\Schulnetz.Client.csproj|c:\\schule\\gibz\\m431-lindauer\\projektarbeit\\m431project\\schulnetz\\schulnetz.client\\schulnetz.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BACEA403-6B16-4EC5-BB9C-1F95272CF71F}|Schulnetz.Client\\Schulnetz.Client.csproj|solutionrelative:schulnetz.client\\schulnetz.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Pages\\Classes\\ClassEdit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Schulnetz.Client\\Pages\\Classes\\ClassEdit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FF3A245-C592-4779-9F64-6209A3323C28}|Schulnetz.Shared\\Schulnetz.Shared.csproj|c:\\schule\\gibz\\m431-lindauer\\projektarbeit\\m431project\\schulnetz\\schulnetz.shared\\dto\\auth\\verificationcodedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7FF3A245-C592-4779-9F64-6209A3323C28}|Schulnetz.Shared\\Schulnetz.Shared.csproj|solutionrelative:schulnetz.shared\\dto\\auth\\verificationcodedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7FF3A245-C592-4779-9F64-6209A3323C28}|Schulnetz.Shared\\Schulnetz.Shared.csproj|c:\\users\\reuttem1\\desktop\\gibz\\m431\\schulnetz\\schulnetz.shared\\dto\\auth\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7FF3A245-C592-4779-9F64-6209A3323C28}|Schulnetz.Shared\\Schulnetz.Shared.csproj|c:\\schule\\gibz\\m431-lindauer\\projektarbeit\\m431project\\schulnetz\\schulnetz.shared\\dto\\auth\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7FF3A245-C592-4779-9F64-6209A3323C28}|Schulnetz.Shared\\Schulnetz.Shared.csproj|solutionrelative:schulnetz.shared\\dto\\auth\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DEFA705D-9933-BC42-CA06-E223F5E49942}|SchulnetzAPI\\SchulnetzAPI.Services\\SchulnetzAPI.Services.csproj|c:\\users\\reuttem1\\desktop\\gibz\\m431\\schulnetz\\schulnetzapi\\schulnetzapi.services\\service\\abstract\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DEFA705D-9933-BC42-CA06-E223F5E49942}|SchulnetzAPI\\SchulnetzAPI.Services\\SchulnetzAPI.Services.csproj|c:\\schule\\gibz\\m431-lindauer\\projektarbeit\\m431project\\schulnetz\\schulnetzapi\\schulnetzapi.services\\service\\abstract\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DEFA705D-9933-BC42-CA06-E223F5E49942}|SchulnetzAPI\\SchulnetzAPI.Services\\SchulnetzAPI.Services.csproj|solutionrelative:schulnetzapi\\schulnetzapi.services\\service\\abstract\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DE84B529-EB98-0499-A073-D088D5BC2670}|SchulnetzAPI\\SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj|c:\\users\\reuttem1\\desktop\\gibz\\m431\\schulnetz\\schulnetzapi\\schulnetzapi.dataaccess\\repository\\subjectexecutionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DE84B529-EB98-0499-A073-D088D5BC2670}|SchulnetzAPI\\SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj|c:\\schule\\gibz\\m431-lindauer\\projektarbeit\\m431project\\schulnetz\\schulnetzapi\\schulnetzapi.dataaccess\\repository\\subjectexecutionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DE84B529-EB98-0499-A073-D088D5BC2670}|SchulnetzAPI\\SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj|solutionrelative:schulnetzapi\\schulnetzapi.dataaccess\\repository\\subjectexecutionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DEFA705D-9933-BC42-CA06-E223F5E49942}|SchulnetzAPI\\SchulnetzAPI.Services\\SchulnetzAPI.Services.csproj|c:\\users\\reuttem1\\desktop\\gibz\\m431\\schulnetz\\schulnetzapi\\schulnetzapi.services\\service\\subjectexecutionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DEFA705D-9933-BC42-CA06-E223F5E49942}|SchulnetzAPI\\SchulnetzAPI.Services\\SchulnetzAPI.Services.csproj|c:\\schule\\gibz\\m431-lindauer\\projektarbeit\\m431project\\schulnetz\\schulnetzapi\\schulnetzapi.services\\service\\subjectexecutionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DEFA705D-9933-BC42-CA06-E223F5E49942}|SchulnetzAPI\\SchulnetzAPI.Services\\SchulnetzAPI.Services.csproj|solutionrelative:schulnetzapi\\schulnetzapi.services\\service\\subjectexecutionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{408FD5CC-1F3C-B17E-F6C3-C4900DB4FAFA}|SchulnetzAPI\\SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|c:\\users\\reuttem1\\desktop\\gibz\\m431\\schulnetz\\schulnetzapi\\schulnetzapi.webapi\\controllers\\subjectexecutioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{408FD5CC-1F3C-B17E-F6C3-C4900DB4FAFA}|SchulnetzAPI\\SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|c:\\schule\\gibz\\m431-lindauer\\projektarbeit\\m431project\\schulnetz\\schulnetzapi\\schulnetzapi.webapi\\controllers\\subjectexecutioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{408FD5CC-1F3C-B17E-F6C3-C4900DB4FAFA}|SchulnetzAPI\\SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj|solutionrelative:schulnetzapi\\schulnetzapi.webapi\\controllers\\subjectexecutioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DEFA705D-9933-BC42-CA06-E223F5E49942}|SchulnetzAPI\\SchulnetzAPI.Services\\SchulnetzAPI.Services.csproj|c:\\users\\reuttem1\\desktop\\gibz\\m431\\schulnetz\\schulnetzapi\\schulnetzapi.services\\service\\abstract\\isubjectexecutionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DEFA705D-9933-BC42-CA06-E223F5E49942}|SchulnetzAPI\\SchulnetzAPI.Services\\SchulnetzAPI.Services.csproj|c:\\schule\\gibz\\m431-lindauer\\projektarbeit\\m431project\\schulnetz\\schulnetzapi\\schulnetzapi.services\\service\\abstract\\isubjectexecutionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DEFA705D-9933-BC42-CA06-E223F5E49942}|SchulnetzAPI\\SchulnetzAPI.Services\\SchulnetzAPI.Services.csproj|solutionrelative:schulnetzapi\\schulnetzapi.services\\service\\abstract\\isubjectexecutionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DE84B529-EB98-0499-A073-D088D5BC2670}|SchulnetzAPI\\SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj|c:\\users\\reuttem1\\desktop\\gibz\\m431\\schulnetz\\schulnetzapi\\schulnetzapi.dataaccess\\repository\\abstract\\isubjectexecutionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DE84B529-EB98-0499-A073-D088D5BC2670}|SchulnetzAPI\\SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj|c:\\schule\\gibz\\m431-lindauer\\projektarbeit\\m431project\\schulnetz\\schulnetzapi\\schulnetzapi.dataaccess\\repository\\abstract\\isubjectexecutionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DE84B529-EB98-0499-A073-D088D5BC2670}|SchulnetzAPI\\SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj|solutionrelative:schulnetzapi\\schulnetzapi.dataaccess\\repository\\abstract\\isubjectexecutionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DE84B529-EB98-0499-A073-D088D5BC2670}|SchulnetzAPI\\SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj|c:\\users\\reuttem1\\desktop\\gibz\\m431\\schulnetz\\schulnetzapi\\schulnetzapi.dataaccess\\model\\subjectexecution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DE84B529-EB98-0499-A073-D088D5BC2670}|SchulnetzAPI\\SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj|c:\\schule\\gibz\\m431-lindauer\\projektarbeit\\m431project\\schulnetz\\schulnetzapi\\schulnetzapi.dataaccess\\model\\subjectexecution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DE84B529-EB98-0499-A073-D088D5BC2670}|SchulnetzAPI\\SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj|solutionrelative:schulnetzapi\\schulnetzapi.dataaccess\\model\\subjectexecution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DE84B529-EB98-0499-A073-D088D5BC2670}|SchulnetzAPI\\SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj|c:\\users\\reuttem1\\desktop\\gibz\\m431\\schulnetz\\schulnetzapi\\schulnetzapi.dataaccess\\model\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DE84B529-EB98-0499-A073-D088D5BC2670}|SchulnetzAPI\\SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj|c:\\schule\\gibz\\m431-lindauer\\projektarbeit\\m431project\\schulnetz\\schulnetzapi\\schulnetzapi.dataaccess\\model\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DE84B529-EB98-0499-A073-D088D5BC2670}|SchulnetzAPI\\SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj|solutionrelative:schulnetzapi\\schulnetzapi.dataaccess\\model\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -50,12 +78,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 12,
+          "SelectedChildIndex": 14,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
@@ -98,28 +122,120 @@
             },
             {
               "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
               "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "VerificationCodeDto.cs",
-              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\Schulnetz.Shared\\DTO\\Auth\\VerificationCodeDto.cs",
-              "RelativeDocumentMoniker": "Schulnetz.Shared\\DTO\\Auth\\VerificationCodeDto.cs",
-              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\Schulnetz.Shared\\DTO\\Auth\\VerificationCodeDto.cs",
-              "RelativeToolTip": "Schulnetz.Shared\\DTO\\Auth\\VerificationCodeDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-09T10:20:27.691Z",
+              "DocumentIndex": 2,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "Schulnetz.Client\\Pages\\Home.razor",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Pages\\Home.razor",
+              "RelativeToolTip": "Schulnetz.Client\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:58:41.161Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\App.razor",
+              "RelativeDocumentMoniker": "Schulnetz.Client\\App.razor",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\App.razor",
+              "RelativeToolTip": "Schulnetz.Client\\App.razor",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:58:06.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Program.cs",
+              "RelativeDocumentMoniker": "Schulnetz.Client\\Program.cs",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Program.cs",
+              "RelativeToolTip": "Schulnetz.Client\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:57:48.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Schulnetz.Client\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Schulnetz.Client\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAmwE0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:59:38.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\_Imports.razor",
+              "RelativeDocumentMoniker": "Schulnetz.Client\\_Imports.razor",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\_Imports.razor",
+              "RelativeToolTip": "Schulnetz.Client\\_Imports.razor",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:58:15.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Schulnetz.Client.csproj",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Schulnetz.Client.csproj",
+              "RelativeDocumentMoniker": "Schulnetz.Client\\Schulnetz.Client.csproj",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Schulnetz.Client.csproj",
+              "RelativeToolTip": "Schulnetz.Client\\Schulnetz.Client.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-02T18:52:16.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClassEdit.razor",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Pages\\Classes\\ClassEdit.razor",
+              "RelativeDocumentMoniker": "Schulnetz.Client\\Pages\\Classes\\ClassEdit.razor",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Client\\Pages\\Classes\\ClassEdit.razor",
+              "RelativeToolTip": "Schulnetz.Client\\Pages\\Classes\\ClassEdit.razor",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:47:46.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VerificationCodeDto.cs",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Shared\\DTO\\Auth\\VerificationCodeDto.cs",
+              "RelativeDocumentMoniker": "Schulnetz.Shared\\DTO\\Auth\\VerificationCodeDto.cs",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Shared\\DTO\\Auth\\VerificationCodeDto.cs",
+              "RelativeToolTip": "Schulnetz.Shared\\DTO\\Auth\\VerificationCodeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T10:20:27.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "LoginRequestDto.cs",
-              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\Schulnetz.Shared\\DTO\\Auth\\LoginRequestDto.cs",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Shared\\DTO\\Auth\\LoginRequestDto.cs",
               "RelativeDocumentMoniker": "Schulnetz.Shared\\DTO\\Auth\\LoginRequestDto.cs",
-              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\Schulnetz.Shared\\DTO\\Auth\\LoginRequestDto.cs",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\Schulnetz.Shared\\DTO\\Auth\\LoginRequestDto.cs",
               "RelativeToolTip": "Schulnetz.Shared\\DTO\\Auth\\LoginRequestDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -127,11 +243,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 9,
               "Title": "IAuthService.cs",
-              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.Services\\Service\\Abstract\\IAuthService.cs",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.Services\\Service\\Abstract\\IAuthService.cs",
               "RelativeDocumentMoniker": "SchulnetzAPI\\SchulnetzAPI.Services\\Service\\Abstract\\IAuthService.cs",
-              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.Services\\Service\\Abstract\\IAuthService.cs",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.Services\\Service\\Abstract\\IAuthService.cs",
               "RelativeToolTip": "SchulnetzAPI\\SchulnetzAPI.Services\\Service\\Abstract\\IAuthService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -139,11 +255,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 13,
               "Title": "ISubjectExecutionService.cs",
-              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.Services\\Service\\Abstract\\ISubjectExecutionService.cs",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.Services\\Service\\Abstract\\ISubjectExecutionService.cs",
               "RelativeDocumentMoniker": "SchulnetzAPI\\SchulnetzAPI.Services\\Service\\Abstract\\ISubjectExecutionService.cs",
-              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.Services\\Service\\Abstract\\ISubjectExecutionService.cs",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.Services\\Service\\Abstract\\ISubjectExecutionService.cs",
               "RelativeToolTip": "SchulnetzAPI\\SchulnetzAPI.Services\\Service\\Abstract\\ISubjectExecutionService.cs",
               "ViewState": "AgIAABgAAAAAAAAAAAA1wCgAAABNAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -151,11 +267,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 12,
               "Title": "SubjectExecutionController.cs",
-              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\SubjectExecutionController.cs",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\SubjectExecutionController.cs",
               "RelativeDocumentMoniker": "SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\SubjectExecutionController.cs",
-              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\SubjectExecutionController.cs",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\SubjectExecutionController.cs",
               "RelativeToolTip": "SchulnetzAPI\\SchulnetzAPI.WebAPI\\Controllers\\SubjectExecutionController.cs",
               "ViewState": "AgIAACcAAAAAAAAAAAAuwDcAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -163,11 +279,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 11,
               "Title": "SubjectExecutionService.cs",
-              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.Services\\Service\\SubjectExecutionService.cs",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.Services\\Service\\SubjectExecutionService.cs",
               "RelativeDocumentMoniker": "SchulnetzAPI\\SchulnetzAPI.Services\\Service\\SubjectExecutionService.cs",
-              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.Services\\Service\\SubjectExecutionService.cs",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.Services\\Service\\SubjectExecutionService.cs",
               "RelativeToolTip": "SchulnetzAPI\\SchulnetzAPI.Services\\Service\\SubjectExecutionService.cs",
               "ViewState": "AgIAAEkAAAAAAAAAAAAwwFkAAABTAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -175,11 +291,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 14,
               "Title": "ISubjectExecutionRepository.cs",
-              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Repository\\Abstract\\ISubjectExecutionRepository.cs",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Repository\\Abstract\\ISubjectExecutionRepository.cs",
               "RelativeDocumentMoniker": "SchulnetzAPI\\SchulnetzAPI.DataAccess\\Repository\\Abstract\\ISubjectExecutionRepository.cs",
-              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Repository\\Abstract\\ISubjectExecutionRepository.cs",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Repository\\Abstract\\ISubjectExecutionRepository.cs",
               "RelativeToolTip": "SchulnetzAPI\\SchulnetzAPI.DataAccess\\Repository\\Abstract\\ISubjectExecutionRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -187,11 +303,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 16,
               "Title": "Teacher.cs",
-              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Model\\Teacher.cs",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Model\\Teacher.cs",
               "RelativeDocumentMoniker": "SchulnetzAPI\\SchulnetzAPI.DataAccess\\Model\\Teacher.cs",
-              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Model\\Teacher.cs",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Model\\Teacher.cs",
               "RelativeToolTip": "SchulnetzAPI\\SchulnetzAPI.DataAccess\\Model\\Teacher.cs",
               "ViewState": "AgIAABQAAAAAAAAAAAAQwCEAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -199,11 +315,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 15,
               "Title": "SubjectExecution.cs",
-              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Model\\SubjectExecution.cs",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Model\\SubjectExecution.cs",
               "RelativeDocumentMoniker": "SchulnetzAPI\\SchulnetzAPI.DataAccess\\Model\\SubjectExecution.cs",
-              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Model\\SubjectExecution.cs",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Model\\SubjectExecution.cs",
               "RelativeToolTip": "SchulnetzAPI\\SchulnetzAPI.DataAccess\\Model\\SubjectExecution.cs",
               "ViewState": "AgIAAAsAAAAAAAAAAAAAwA4AAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -211,11 +327,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 10,
               "Title": "SubjectExecutionRepository.cs",
-              "DocumentMoniker": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Repository\\SubjectExecutionRepository.cs",
+              "DocumentMoniker": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Repository\\SubjectExecutionRepository.cs",
               "RelativeDocumentMoniker": "SchulnetzAPI\\SchulnetzAPI.DataAccess\\Repository\\SubjectExecutionRepository.cs",
-              "ToolTip": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Repository\\SubjectExecutionRepository.cs",
+              "ToolTip": "C:\\Schule\\GIBZ\\M431-Lindauer\\Projektarbeit\\M431Project\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\Repository\\SubjectExecutionRepository.cs",
               "RelativeToolTip": "SchulnetzAPI\\SchulnetzAPI.DataAccess\\Repository\\SubjectExecutionRepository.cs",
               "ViewState": "AgIAAB4AAAAAAAAAAAAYwDAAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

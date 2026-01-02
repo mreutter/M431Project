@@ -1,0 +1,61 @@
+﻿<h3>Register</h3>
+
+@code {
+
+}
+@page "/register"
+@inject AuthApi AuthApi
+@inject NavigationManager Nav
+
+<h3>Registrierung (Lehrperson)</h3>
+
+<p>
+    Registrierung ist nur möglich, wenn deine <b>Email bereits im System existiert</b>
+    und du einen <b>Einladungscode</b> von der Schule erhalten hast.
+</p>
+
+<div style="max-width:520px; display:grid; gap:10px;">
+    <input placeholder="Vorname" @bind="firstname" />
+    <input placeholder="Nachname" @bind="lastname" />
+    <input placeholder="Email" @bind="email" />
+    <input placeholder="Einladungscode" @bind="inviteCode" />
+    <input placeholder="Neues Passwort" type="password" @bind="password" />
+
+    <button @onclick="Registers">Registrieren</button>
+
+    <p style="color:green">@ok</p>
+    <p style="color:red">@err</p>
+</div>
+
+@code {
+    string firstname = "";
+    string lastname = "";
+    string email = "";
+    string inviteCode = "";
+    string password = "";
+    string? ok;
+    string? err;
+
+    async Task Registers()
+    {
+        ok = err = null;
+
+        var success = await AuthApi.RegisterTeacherAsync(new RegisterTeacherRequestDto
+        {
+            Firstname = firstname,
+            Lastname = lastname,
+            Email = email,
+            InviteCode = inviteCode,
+            Password = password
+        });
+
+        if (!success)
+        {
+            err = "Registrierung fehlgeschlagen (Email/Name/Code prüfen).";
+            return;
+        }
+
+        ok = "Registrierung erfolgreich. Bitte jetzt einloggen.";
+        Nav.NavigateTo("/login");
+    }
+}

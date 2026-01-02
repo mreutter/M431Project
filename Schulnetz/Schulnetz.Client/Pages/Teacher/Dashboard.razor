@@ -1,0 +1,6 @@
+﻿@page "/teacher/dashboard"
+@using Microsoft.AspNetCore.Authorization
+@attribute [Authorize(Roles = "Teacher")]
+
+<h3>Lehrperson Dashboard</h3>
+<p>Hier kannst du Modulnoten-Anpassungen erstellen und deine Anfragen verfolgen.</p>
