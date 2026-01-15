@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Schulnutz.Client")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cbd6927d3273bb54b98cbb0f8ad4831374d08fd1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7fab482fc0716808e25970fb57ead45c68a52f96")]
 [assembly: System.Reflection.AssemblyProductAttribute("Schulnutz.Client")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Schulnutz.Client")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
