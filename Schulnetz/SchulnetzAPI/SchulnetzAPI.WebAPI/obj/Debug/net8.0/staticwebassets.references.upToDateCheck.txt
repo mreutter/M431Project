@@ -1,8 +1,0 @@
-C:\Users\sayid\Downloads\Schulnetz.Client\obj\Debug\net8.0\staticwebassets.build.json
-C:\Users\sayid\Downloads\Schulnetz.Client\obj\Debug\net8.0\staticwebassets.build.json
-C:\Users\sayid\Downloads\Schulnetz.Client\obj\Debug\net8.0\staticwebassets.build.json
-C:\Users\sayid\Downloads\Schulnetz.Client\obj\Debug\net8.0\staticwebassets.build.json
-C:\Users\sayid\Downloads\Schulnetz.Client\obj\Debug\net8.0\staticwebassets.build.json
-C:\Users\sayid\Downloads\Schulnetz.Client\obj\Debug\net8.0\staticwebassets.build.json
-C:\Users\sayid\Downloads\Schulnetz.Client\obj\Debug\net8.0\staticwebassets.build.json
-C:\Users\sayid\Downloads\Schulnetz.Client\obj\Debug\net8.0\staticwebassets.build.json
