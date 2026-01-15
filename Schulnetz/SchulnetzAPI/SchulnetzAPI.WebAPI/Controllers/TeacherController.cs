@@ -8,7 +8,7 @@ namespace SchulnetzAPI.WebAPI.Controllers; //Custom Path
 
 [Route("api/[controller]")] //Custom Route
 [ApiController]
-/*[Authorize]*/
+[Authorize]
 public class Teacher : ControllerBase
 {
     private readonly ITeacherService _teacherService;
@@ -55,6 +55,7 @@ public class Teacher : ControllerBase
     [HttpDelete]
     public ActionResult DeleteTeacher(int id)
     {
+
         return _teacherService.DeleteTeacher(id) ? NoContent() : NotFound();
     }
 

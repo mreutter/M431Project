@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Schulnutz.Client\\Schulnutz.Client.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\SchulnetzAPI\\SchulnetzAPI.WebAPI\\SchulnetzAPI.WebAPI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

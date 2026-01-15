@@ -1,0 +1,76 @@
+﻿@page "/vp/inbox"
+@attribute [Authorize(Roles = "VicePrincipal")]
+
+@using Microsoft.AspNetCore.Authorization
+@using Schulnetz.Shared.DTO.AdjustAverageRequest
+@inject AverageAdjustRequestApi Api
+
+<h3>Inbox – Pending Modulnoten</h3>
+
+@if (items is null)
+{
+    <p>Lade...</p>
+}
+else if (items.Count == 0)
+{
+
+    <p>Keine Pending Anfragen.</p>
+}
+else
+{
+    <table style="width:100%; border-collapse:collapse;">
+        <thead>
+            <tr>
+                <th style="border-bottom:1px solid #ddd;">ID</th>
+                <th style="border-bottom:1px solid #ddd;">SA</th>
+                <th style="border-bottom:1px solid #ddd;">Neue Note</th>
+                <th style="border-bottom:1px solid #ddd;">Aktion</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var r in items)
+            {
+                <tr>
+                    <td>@r.Id</td>
+                    <td>@r.Dto.SubjectAttendanceId</td>
+                    <td>@r.Dto.AdjustedAverage</td>
+                    <td>
+                        <button @onclick="() => Decide(r.Id, true)">Approve</button>
+                        <button @onclick="() => Decide(r.Id, false)">Reject</button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+<p style="color:green">@ok</p>
+<p style="color:red">@err</p>
+
+@code {
+    List<ApiWrap<AverageAdjustRequestDto>>? items;
+    string? ok; string? err;
+
+    protected override async Task OnInitializedAsync() => await Reload();
+
+    async Task Reload()
+    {
+        ok = err = null;
+        items = await Api.GetPendingAsync();
+    }
+
+    async Task Decide(int id, bool approve)
+    {
+        ok = err = null;
+        try
+        {
+            await Api.DecideAsync(id, approve);
+            ok = approve ? "Approved." : "Rejected.";
+        }
+        catch (Exception ex)
+        {
+            err = ex.Message;
+        }
+        await Reload();
+    }
+}

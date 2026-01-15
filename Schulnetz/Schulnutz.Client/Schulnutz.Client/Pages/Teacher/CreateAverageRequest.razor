@@ -1,0 +1,135 @@
+﻿@page "/teacher/Adjustnewaverage"
+@attribute [Authorize(Roles = "Teacher")]
+@using Microsoft.AspNetCore.Authorization
+@using Microsoft.AspNetCore.Components.Authorization
+@using Schulnetz.Client.Models
+@inject AuthenticationStateProvider Auth
+@inject SubjectExecutionApi ExecutionApi
+@inject SubjectAttendanceApi AttendanceApi
+@inject StudentApi StudentApi
+@inject SubjectApi SubjectApi
+@inject AverageAdjustRequestApi RequestApi
+@inject NavigationManager Nav
+
+
+<h3>Neue Zeugnisnotenanpassung (Modulnote)</h3>
+
+@if (loading)
+{
+    <p>Lade...</p>
+}
+else
+{
+    <div style="max-width:820px; display:grid; gap:12px;">
+        <label>Modul + Lernende:r auswählen (nur eigene)</label>
+        <select @bind="selectedAttendanceId">
+            <option value="0">-- auswählen --</option>
+            @foreach (var r in rows)
+            {
+                <option value="@r.AttendanceId">@r.Label</option>
+            }
+        </select>
+
+        <label>Neue Modulnote (nur 0.5 Schritte)</label>
+        <input type="number" step="0.5" @bind="adjustedAverage" />
+        <small style="color:@(GradeRules.IsHalfStep(adjustedAverage) ? "green" : "red")">
+            @(GradeRules.IsHalfStep(adjustedAverage) ? "OK" : "Wert muss in 0.5 Schritten sein")
+        </small>
+
+        <button @onclick="Submit" disabled="@(!canSubmit)">Anfrage senden</button>
+        <p style="color:red">@err</p>
+    </div>
+}
+
+@code {
+    bool loading = true;
+    int selectedAttendanceId = 0;
+    double adjustedAverage;
+    string? err;
+
+    List<Row> rows = new();
+    bool canSubmit => selectedAttendanceId > 0 && GradeRules.IsHalfStep(adjustedAverage);
+
+    protected override async Task OnInitializedAsync()
+    {
+        loading = true;
+        err = null;
+
+        try
+        {
+            var auth = await Auth.GetAuthenticationStateAsync();
+
+            var teacherIdStr = auth.User.FindFirst("teacher_id")?.Value;
+
+            if (!int.TryParse(teacherIdStr, out var teacherId) || teacherId <= 0)
+            {
+                err = "TeacherId konnte aus Token nicht gelesen werden (teacher_id). Bitte Logout/Login.";
+                return;
+            }
+
+            // NIE ohne null-guard
+            var executions = await ExecutionApi.GetByTeacherIdAsync(teacherId) ?? new();
+            var executionIds = executions.Select(x => x.Id).ToHashSet();
+
+            var attendances = await AttendanceApi.GetAllAsync() ?? new();
+            var myAttendances = attendances
+                .Where(a => executionIds.Contains(a.Dto.SubjectExecutionId))
+                .ToList();
+
+            var students = await StudentApi.GetAllMapAsync() ?? new();
+            var subjects = await SubjectApi.GetAllMapAsync() ?? new();
+
+            var execMap = executions.ToDictionary(x => x.Id, x => x.Dto);
+
+            rows = myAttendances.Select(a =>
+            {
+                var sa = a.Dto;
+
+                var stName = students.TryGetValue(sa.StudentId, out var st)
+                    ? $"{st.Firstname} {st.Lastname}"
+                    : $"Student#{sa.StudentId}";
+
+                var modName = "Modul?";
+                if (execMap.TryGetValue(sa.SubjectExecutionId, out var ex) &&
+                    subjects.TryGetValue(ex.SubjectId, out var subj))
+                {
+                    modName = subj.Designation;
+                }
+
+                var label = $"{stName} – {modName} | SA#{a.Id} | Actual={sa.ActualAverage} Adjusted={sa.AdjustedAverage}";
+                return new Row(a.Id, label);
+            }).ToList();
+        }
+        catch (Exception ex)
+        {
+            err = $"Fehler beim Laden: {ex.Message}";
+        }
+        finally
+        {
+            loading = false;
+        }
+    }
+
+
+    async Task Submit()
+    {
+        err = null;
+
+        if (!GradeRules.IsHalfStep(adjustedAverage))
+        {
+            err = "Note muss in 0.5 Schritten sein.";
+            return;
+        }
+
+        var id = await RequestApi.CreateAsync(new CreateAverageAdjustRequestDto
+        {
+            StatusId = 1, // Backend setzt ohnehin Pending
+            SubjectAttendanceId = selectedAttendanceId,
+            AdjustedAverage = adjustedAverage
+        });
+
+        Nav.NavigateTo("/teacher/requests");
+    }
+
+    record Row(int AttendanceId, string Label);
+}

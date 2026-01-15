@@ -8,7 +8,7 @@ namespace SchulnetzAPI.WebAPI.Controllers; //Custom Path
 
 [Route("api/[controller]")] //Custom Route
 [ApiController]
-/*[Authorize]*/
+[Authorize]
 public class SubjectExecution : ControllerBase
 {
     private readonly ISubjectExecutionService _subjectExecutionService;

@@ -1,0 +1,51 @@
+﻿@page "/teacher/requests"
+@attribute [Authorize(Roles = "Teacher")]
+@using Microsoft.AspNetCore.Authorization
+@using Schulnetz.Shared.DTO.AdjustAverageRequest
+@inject AverageAdjustRequestApi Api
+
+<h3>Meine Anfragen</h3>
+
+@if (items is null)
+{
+    <p>Lade...</p>
+}
+else if (items.Count == 0)
+{
+
+    <p>Keine Anfragen.</p>
+}
+else
+{
+    <table style="width:100%; border-collapse:collapse;">
+        <thead>
+            <tr>
+                <th style="border-bottom:1px solid #ddd;">ID</th>
+                <th style="border-bottom:1px solid #ddd;">SA</th>
+                <th style="border-bottom:1px solid #ddd;">Neue Note</th>
+                <th style="border-bottom:1px solid #ddd;">Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var r in items ?? Enumerable.Empty<AverageAdjustRequestDto>())
+            {
+                <tr>
+                    <td>@r.SubjectAttendanceId</td>
+                    <td>@r.AdjustedAverage</td>
+                    <td>@StatusLabels.Label(r.StatusId)</td>
+                </tr>
+            }
+        </tbody>
+
+    </table>
+}
+
+@code {
+    List<AverageAdjustRequestDto>? items;
+
+    protected override async Task OnInitializedAsync()
+    {
+        items = await Api.GetAllAsync();
+    }
+
+}

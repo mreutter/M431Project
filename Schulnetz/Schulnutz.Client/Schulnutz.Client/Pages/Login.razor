@@ -1,0 +1,38 @@
+﻿@page "/login"
+@using Microsoft.AspNetCore.Components.Authorization
+@inject AuthApi AuthApi
+@inject Schulnetz.Client.Auth.TokenStorage TokenStorage
+@inject AuthenticationStateProvider AuthState
+
+@inject NavigationManager Nav
+
+<h3>Login</h3>
+
+<div style="max-width:420px; display:grid; gap:10px;">
+    <input placeholder="Email" @bind="email" />
+    <input placeholder="Passwort" type="password" @bind="password" />
+    <button @onclick="DoLogin">Login</button>
+    <p style="color:red">@error</p>
+</div>
+
+@code {
+    string email = "";
+    string password = "";
+    string? error;
+
+    async Task DoLogin()
+    {
+        error = null;
+
+        var res = await AuthApi.LoginAsync(new LoginRequestDto { Email = email, Password = password });
+        if (res?.Token is null) { error = "Login fehlgeschlagen."; return; }
+
+        await TokenStorage.SetTokenAsync(res.Token);
+
+        // Auth State refresh
+        if (AuthState is Schulnetz.Client.Auth.JwtAuthStateProvider p)
+            p.NotifyAuthChanged();
+
+        Nav.NavigateTo("/");
+    }
+}

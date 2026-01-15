@@ -753,23 +753,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\reuttem1\\.nuget\\packages\\": {},
+    "C:\\Users\\sayid\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj",
+      "projectUniqueName": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj",
       "projectName": "SchulnetzAPI.DataAccess",
-      "projectPath": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj",
-      "packagesPath": "C:\\Users\\reuttem1\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\reuttem1\\Desktop\\GIBZ\\M431\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\obj\\",
+      "projectPath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\SchulnetzAPI.DataAccess.csproj",
+      "packagesPath": "C:\\Users\\sayid\\.nuget\\packages\\",
+      "outputPath": "C:\\Schule\\GIBZ\\M431-Lindauer\\Schulnetz\\SchulnetzAPI\\SchulnetzAPI.DataAccess\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\reuttem1\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\sayid\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],

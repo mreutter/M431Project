@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Schulnetz.Shared")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c70dced1d4eaa28d28e79ca9235d4427a6ea4c17")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Schulnetz.Shared")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Schulnetz.Shared")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
